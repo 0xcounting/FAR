@@ -130,6 +130,23 @@ chain it exists on) and `related`:
 
 - `related.sameName` / `related.sameSymbol` — the other coins in the collision.
 
+## As an MCP server
+
+For agents, FAR is also a remote [Model Context Protocol](https://modelcontextprotocol.io)
+server (Streamable HTTP, no key, read-only), named `com.0xcounting/far` for the
+MCP Registry ([`mcp/server.json`](mcp/server.json)). It holds no data of its own: every tool call reads the same
+static files described above, trimmed to fit a model's context.
+
+| Tool | Answers |
+|---|---|
+| `find_assets` | every asset with a name or ticker, canonical first, optionally on one chain |
+| `lookup_asset` | one asset by CoinGecko id, with all its CAIP-19 deployments |
+| `resolve_caip19` | the CoinGecko id at a CAIP-19, or at a chain + contract address |
+| `registry_info` | the release version and counts, for citing which build answered |
+
+The code is [`mcp/worker.js`](mcp/worker.js), one dependency-free Cloudflare Worker;
+`cd mcp && npx wrangler dev` runs it locally against the published registry.
+
 ## What this registry needs from the standards it uses
 
 38 of the identifiers published here are **not defined by any CASA
@@ -175,3 +192,7 @@ obtained it, and the sha256 of the exact snapshot every build consumed.
 
 FAR is not affiliated with, endorsed by, or speaking for CoinGecko or the Chain
 Agnostic Standards Alliance.
+
+FAR is maintained by [0xcounting](https://0xcounting.com), crypto tax software for
+German tax advisors. We built it because pricing on-chain activity needs this
+mapping, and it is more useful in the open.
