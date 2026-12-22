@@ -285,11 +285,18 @@ async function callTool(name, args, origin, ctx) {
 // --- shaping -------------------------------------------------------------
 // Responses are trimmed for a model's context: /symbol/usdc.json is ~200 KB raw.
 
-const FAMILY_RANK = { canonical: 0, standalone: 1, derivative: 2 };
+// Canonical first, then its bridged / wrapped copies (what someone asking for
+// "USDC" most likely holds), then unrelated coins that merely share the ticker.
+// Within a family, the most widely deployed first, so a same-ticker meme coin
+// with no deployments sinks to the bottom.
+const FAMILY_RANK = { canonical: 0, derivative: 1, standalone: 2 };
 function byFamily(a, b) {
   const fa = FAMILY_RANK[a.family?.family] ?? 3;
   const fb = FAMILY_RANK[b.family?.family] ?? 3;
-  return fa - fb || (b.family?.citedBy ?? 0) - (a.family?.citedBy ?? 0) || a.coingeckoId.localeCompare(b.coingeckoId);
+  return fa - fb
+    || (b.deployments?.length ?? 0) - (a.deployments?.length ?? 0)
+    || (b.family?.citedBy ?? 0) - (a.family?.citedBy ?? 0)
+    || a.coingeckoId.localeCompare(b.coingeckoId);
 }
 
 function deployment(d) {

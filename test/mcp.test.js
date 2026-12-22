@@ -65,6 +65,10 @@ test('find_assets puts the canonical asset first and trims to the limit', async 
   assert.equal(s.returned, 5);
   assert.equal(s.assets[0].family, 'canonical');
   assert.equal(s.assets[0].coingeckoId, 'usd-coin');
+  // Bridged copies of USDC outrank unrelated coins that only share the ticker,
+  // and nothing with zero deployments sits above something deployed.
+  assert.equal(s.assets[1].family, 'derivative');
+  for (const a of s.assets.slice(1)) assert.ok(a.deploymentCount > 0, `${a.coingeckoId} has no deployments`);
   assert.ok(JSON.stringify(s).length < 40_000, 'response stays small enough for a model context');
 });
 
