@@ -110,7 +110,8 @@ the route: every URL it has ever published keeps resolving.
 `data/history.json` records all of this. The refresh job writes it by comparing
 each new snapshot with the last committed one (`scripts/update-history.js`), and
 CI fails any build that would stop serving a path the live registry serves
-(`scripts/check-routes.js`).
+(`scripts/check-routes.js`). A refresh that passes every check lands and deploys
+by itself; one that does not opens an issue (GOVERNANCE.md, "Upstream refreshes").
 
 `version` is the date the registry's data last changed, not the build date.
 

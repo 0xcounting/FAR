@@ -1,15 +1,20 @@
 name: refresh-sources
 on:
   schedule:
-    # Daily: as current as upstream. Each run rebuilds the one rolling PR
-    # (branch refresh/sources) on top of main, so an unmerged refresh is
-    # replaced by the newer one, never stacked.
+    # Daily: as current as upstream. A refresh that passes every check lands
+    # on main by itself (GOVERNANCE.md, "Upstream refreshes"); one that does
+    # not opens an issue for a maintainer instead.
     - cron: '0 4 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: write   # push the refresh to main
+  actions: write    # start the deploy (a GITHUB_TOKEN push triggers no workflow)
+  issues: write     # report a refresh that could not land
+
+concurrency:
+  group: far-refresh
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -74,38 +79,71 @@ jobs:
           # Routes are permanent: whatever upstream delisted, renamed or dropped
           # since the committed snapshot goes into data/history.json, and the
           # build keeps serving it marked as such.
-          node scripts/update-history.js --prev HEAD --date "$(date -u +%F)"
+          node scripts/update-history.js --prev HEAD --date "$(date -u +%F)" --max-drop 0.02
           node src/validate.js
           node src/build.js | tee /tmp/build.log
           # ci.yml fails any commit whose README stats lag dist/index.json,
           # so the refresh must carry the regenerated table itself.
           node scripts/update-readme-stats.js
 
-      # The PR this opens is authored by github-actions[bot], and the repo's
-      # "approve workflows from first-time contributors" setting holds the PR's
-      # own CI run until a maintainer clicks "Approve and run". Run the tests
-      # here too, so the refresh is known-good before anyone looks, and ask the
-      # maintainer for review so it does not sit unseen (Nov and Dec 2026 did).
+      # Everything ci.yml checks, here, because this job lands on main itself
+      # and a push made with GITHUB_TOKEN starts no other workflow.
       - name: test the refreshed build
         run: npm test
+
+      - name: build is deterministic
+        run: |
+          ROOT1=$(node -e "console.log(require('./dist/manifest.json').merkleRoot)")
+          rm -rf dist
+          node src/build.js > /dev/null
+          ROOT2=$(node -e "console.log(require('./dist/manifest.json').merkleRoot)")
+          [ "$ROOT1" = "$ROOT2" ] || { echo "::error::build is not deterministic: $ROOT1 != $ROOT2"; exit 1; }
 
       # Routes are permanent (GOVERNANCE.md, Stability). Fails if this build
       # would stop serving any path the live registry serves today.
       - name: no published route disappears
         run: node scripts/check-routes.js --previous https://0xcounting.github.io/FAR/manifest.json
 
-      - name: open a pull request
-        uses: peter-evans/create-pull-request@v6
-        with:
-          branch: refresh/sources
-          commit-message: 'chore: refresh upstream snapshots'
-          add-paths: |
-            data/sources
-            data/history.json
-            README.md
-          title: 'chore: refresh upstream snapshots'
-          body-path: /tmp/build.log
-          labels: sources
-          reviewers: okwme
-          assignees: okwme
-          delete-branch: true
+      # Auto-merge, within limits (GOVERNANCE.md, "Upstream refreshes"): a
+      # refresh may change only the vendored snapshots, the history that keeps
+      # dropped routes alive, and the README stats generated from them. Any
+      # other change fails here and goes to a maintainer as an issue.
+      - name: land on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          CHANGED=$(git status --porcelain | awk '{print $2}')
+          if [ -z "$CHANGED" ]; then echo "upstream unchanged; nothing to land"; exit 0; fi
+          OUTSIDE=$(printf '%s\n' "$CHANGED" | grep -v -E '^(data/sources/[^/]+\.json\.gz|data/history\.json|README\.md)$' || true)
+          if [ -n "$OUTSIDE" ]; then
+            echo "::error::refresh changed files outside the auto-merge allowlist:"; printf '%s\n' "$OUTSIDE"; exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/sources data/history.json README.md
+          { echo "chore: refresh upstream snapshots ($(date -u +%F))"; echo; \
+            echo "Landed automatically: validate, tests, deterministic build and the"; \
+            echo "route-permanence check all passed (GOVERNANCE.md, Upstream refreshes)."; echo; \
+            sed -n '/^far build/,$p' /tmp/build.log; } > /tmp/msg
+          git commit -q -F /tmp/msg
+          # If main moved while this ran, do not rebase data onto a tree it was
+          # not checked against: fail, and tomorrow's run starts from the new main.
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
+
+      - name: report a refresh that could not land
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          OPEN=$(gh issue list --label refresh-failed --state open --json number -q '.[0].number')
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --body "Failed again: $RUN"
+          else
+            gh label create refresh-failed --color B60205 --description 'Daily upstream refresh could not land' 2>/dev/null || true
+            gh issue create --label refresh-failed --assignee okwme \
+              --title 'Daily upstream refresh could not land' \
+              --body "The refresh failed a check and nothing was published. Run: $RUN"
+          fi

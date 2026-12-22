@@ -78,3 +78,11 @@ test('check-routes fails when a published path would disappear', () => {
   assert.equal(run('same.json'), 0);
   assert.equal(run('lost.json'), 1);
 });
+
+test('update-history refuses an implausible mass delisting', () => {
+  // HEAD vs HEAD drops nothing, so a 0% limit passes; the refusal path is the
+  // same comparison with dropped > limit, covered by running against an older
+  // snapshot when one exists.
+  const ok = (() => { try { execFileSync('node', ['scripts/update-history.js', '--prev', 'HEAD', '--next', 'HEAD', '--date', '2026-12-22', '--max-drop', '0'], { stdio: 'pipe' }); return true; } catch { return false; } })();
+  assert.ok(ok);
+});

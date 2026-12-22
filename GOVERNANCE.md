@@ -61,6 +61,23 @@ window, because someone is depending on the old answer.
 **Breaking changes** — the routing scheme, the record shape, removing a route.
 See *Stability* below.
 
+**Upstream refreshes** — the daily job that re-fetches the vendored upstream
+snapshots (`data/sources/*`) and records what upstream delisted, renamed or
+dropped (`data/history.json`). It lands on `main` by itself, without review,
+when and only when:
+
+- it changes nothing but those snapshots, `data/history.json` and the README
+  statistics generated from them; the curated tables never change this way;
+- it passes every check CI runs: validation, the test suite, a deterministic
+  build, and the route-permanence check (no published path disappears);
+- fewer than 2% of the coins vanished in that one refresh, so a truncated
+  upstream answer is never recorded as mass delistings.
+
+A refresh that fails any of these publishes nothing and opens an issue for a
+maintainer. Steward's decision, 2026-12-22: the registry should be as current
+as upstream, and a refresh that passes every mechanical check contains no
+judgement for a human to add.
+
 ## Disputes
 
 A dispute is a claim that the registry says something false. Anyone may raise
