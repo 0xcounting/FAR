@@ -5,10 +5,11 @@ main = "worker.js"
 compatibility_date = "2026-09-01"
 workers_dev = true
 
-[vars]
-FAR_ORIGIN = "https://0xcounting.github.io/FAR"
-
 # far.0xcounting.com serves the registry website and JSON routes (mirrored
 # from GitHub Pages) and the MCP endpoint at /mcp. The 0xcounting.com zone is
 # on the same Cloudflare account, so deploy creates the DNS record.
+# (Top-level keys must come before any [table], or TOML files them under it.)
 routes = [{ pattern = "far.0xcounting.com", custom_domain = true }]
+
+[vars]
+FAR_ORIGIN = "https://0xcounting.github.io/FAR"
