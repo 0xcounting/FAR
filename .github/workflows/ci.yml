@@ -27,6 +27,11 @@ jobs:
       - name: build
         run: node src/build.js | tee build.log
 
+      # Routes are permanent (GOVERNANCE.md, Stability). Fails if this build
+      # would stop serving any path the live registry serves today.
+      - name: no published route disappears
+        run: node scripts/check-routes.js --previous https://0xcounting.github.io/FAR/manifest.json
+
       # Unit tests run after the build because the CAIP-19 suite checks every
       # published deployment for validity and route reversibility.
       - name: test

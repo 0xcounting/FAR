@@ -32,7 +32,8 @@ const INSTRUCTIONS = [
   'unique: the result is a group, and `family` tells the canonical asset from wrappers and bridged copies),',
   'lookup_asset when you have a CoinGecko id, and resolve_caip19 when you have a CAIP-19 or a chain plus',
   'contract address. Every deployment carries a `confidence`; `low` means the chain mapping or the CAIP-19',
-  'namespace is not yet backed by a ratified standard. Data is public, free and read-only.',
+  'namespace is not yet backed by a ratified standard. Assets CoinGecko has since delisted stay resolvable',
+  'and are marked `delisted` / `delistedSince`; renamed assets carry their `formerNames`. Data is public, free and read-only.',
   'Maintained by 0xcounting (https://0xcounting.com), crypto tax software for German tax advisors.',
 ].join(' ');
 
@@ -293,14 +294,20 @@ const FAMILY_RANK = { canonical: 0, derivative: 1, standalone: 2 };
 function byFamily(a, b) {
   const fa = FAMILY_RANK[a.family?.family] ?? 3;
   const fb = FAMILY_RANK[b.family?.family] ?? 3;
-  return fa - fb
+  // Delisted coins (no longer on CoinGecko) stay findable but come last.
+  return (a.delisted ? 1 : 0) - (b.delisted ? 1 : 0)
+    || fa - fb
     || (b.deployments?.length ?? 0) - (a.deployments?.length ?? 0)
     || (b.family?.citedBy ?? 0) - (a.family?.citedBy ?? 0)
     || a.coingeckoId.localeCompare(b.coingeckoId);
 }
 
 function deployment(d) {
-  return { caip19: d.caip19, chain: d.chainName || d.coingeckoPlatform || d.caip2, caip2: d.caip2, confidence: d.confidence, ...(d.verified ? { verified: true } : {}) };
+  return {
+    caip19: d.caip19, chain: d.chainName || d.coingeckoPlatform || d.caip2, caip2: d.caip2, confidence: d.confidence,
+    ...(d.verified ? { verified: true } : {}),
+    ...(d.delisted ? { delistedSince: d.delisted.since } : {}),
+  };
 }
 
 function onChain(deps, chain) {
@@ -317,6 +324,7 @@ function summarize(a, chain) {
     name: a.name,
     symbol: a.symbol,
     family: a.family?.family ?? null,
+    ...(a.delisted ? { delistedSince: a.delisted.since } : {}),
     deploymentCount: (a.deployments ?? []).length,
     deployments: deps.slice(0, 10).map(deployment),
     ...(deps.length > 10 ? { moreDeployments: deps.length - 10 } : {}),
@@ -332,6 +340,9 @@ function detail(a, chain) {
     name: a.name,
     symbol: a.symbol,
     family: a.family ?? null,
+    ...(a.delisted ? { delisted: a.delisted } : {}),
+    ...(a.formerNames ? { formerNames: a.formerNames } : {}),
+    ...(a.formerSymbols ? { formerSymbols: a.formerSymbols } : {}),
     deploymentCount: (a.deployments ?? []).length,
     deployments: deps.map(deployment),
     related: {
