@@ -8,6 +8,7 @@ workers_dev = true
 [vars]
 FAR_ORIGIN = "https://0xcounting.github.io/FAR"
 
-# Custom domain, enabled once the hostname is agreed (needs the 0xcounting.com
-# zone on the same Cloudflare account):
-# routes = [{ pattern = "mcp.0xcounting.com", custom_domain = true }]
+# far.0xcounting.com serves the registry website and JSON routes (mirrored
+# from GitHub Pages) and the MCP endpoint at /mcp. The 0xcounting.com zone is
+# on the same Cloudflare account, so deploy creates the DNS record.
+routes = [{ pattern = "far.0xcounting.com", custom_domain = true }]

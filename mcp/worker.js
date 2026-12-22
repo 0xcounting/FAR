@@ -11,7 +11,9 @@
 // is four methods (initialize, ping, tools/list, tools/call), and writing them
 // out keeps this file auditable in one read, like the rest of FAR.
 //
-// Endpoint: POST /mcp. GET / describes the server for a person who opens it.
+// Endpoint: POST /mcp. /mcp.json describes it. Every other GET mirrors the
+// registry from FAR_ORIGIN, so this one hostname is both the website and the
+// MCP server.
 
 import { slug, caipPath } from '../src/lib/slug.js';
 
@@ -120,9 +122,12 @@ export default {
       return handleRpc(request, origin, ctx);
     }
 
-    if (url.pathname === '/' && (request.method === 'GET' || request.method === 'HEAD')) {
+    // A small machine-readable description of this endpoint, for whoever
+    // finds the hostname and wonders what speaks MCP here.
+    if (url.pathname === '/mcp.json' && (request.method === 'GET' || request.method === 'HEAD')) {
       return json({
         name: 'FAR — Free Asset Resolver (MCP server)',
+        registryName: 'com.0xcounting/far',
         mcp: `${url.origin}/mcp`,
         transport: 'streamable-http',
         tools: TOOLS.map((t) => t.name),
@@ -132,9 +137,38 @@ export default {
       });
     }
 
-    return json({ error: 'not_found', mcp: `${url.origin}/mcp` }, 404);
+    // Everything else is the registry itself: the docs page, llms.txt,
+    // openapi.json and every JSON route, mirrored from the origin. The page
+    // derives its base from location.pathname, so it works at the root here
+    // exactly as it does under /FAR on GitHub Pages.
+    if (request.method === 'GET' || request.method === 'HEAD') return mirror(request, url, origin, ctx);
+    return text('Method Not Allowed', 405, { allow: 'GET, HEAD, OPTIONS' });
   },
 };
+
+async function mirror(request, url, origin, ctx) {
+  const upstream = new Request(`${origin}${url.pathname}`, {
+    method: request.method,
+    headers: { 'user-agent': 'far-mcp/0.1 (+https://github.com/0xcounting/FAR)' },
+  });
+  const res = await fetch(upstream, { cf: { cacheTtl: 300, cacheEverything: true } });
+  // "No asset by that name" is a normal answer; give a JSON client JSON, not
+  // GitHub Pages' HTML 404 page.
+  if (res.status === 404 && url.pathname.endsWith('.json')) {
+    return new Response(JSON.stringify({ error: 'not_found', path: url.pathname, docs: 'https://github.com/0xcounting/FAR' }), {
+      status: 404,
+      headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60', ...cors() },
+    });
+  }
+  const headers = new Headers();
+  for (const h of ['content-type', 'content-encoding', 'etag', 'last-modified']) {
+    const v = res.headers.get(h);
+    if (v) headers.set(h, v);
+  }
+  headers.set('cache-control', res.ok ? 'public, max-age=300, stale-while-revalidate=86400' : 'public, max-age=60');
+  for (const [k, v] of Object.entries(cors())) headers.set(k, v);
+  return new Response(request.method === 'HEAD' ? null : res.body, { status: res.status, headers });
+}
 
 async function handleRpc(request, origin, ctx) {
   let msg;

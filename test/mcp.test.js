@@ -13,7 +13,8 @@ const realFetch = globalThis.fetch;
 
 before(() => {
   globalThis.fetch = async (req) => {
-    const path = decodeURIComponent(new URL(req.url ?? req).pathname).replace(/^\//, '');
+    let path = decodeURIComponent(new URL(req.url ?? req).pathname).replace(/^\//, '');
+    if (path === '' || path.endsWith('/')) path += 'index.html';
     try {
       return new Response(await readFile(DIST + path), { headers: { 'content-type': 'application/json' } });
     } catch {
@@ -95,4 +96,19 @@ test('registry_info reports the release version', async () => {
   const s = (await call('registry_info', {})).structuredContent;
   assert.match(s.version, /^\d{4}-\d{2}-\d{2}/);
   assert.ok(s.counts.coins > 0);
+});
+
+test('every other GET mirrors the registry, so the hostname is also the website', async () => {
+  const page = await worker.fetch(new Request('https://far.test/'), env, {});
+  assert.equal(page.status, 200);
+  assert.match(await page.text(), /<title>FAR/);
+  const cg = await worker.fetch(new Request('https://far.test/cg/tether.json'), env, {});
+  assert.equal(cg.status, 200);
+  assert.equal((await cg.json()).asset.coingeckoId, 'tether');
+  assert.equal(cg.headers.get('access-control-allow-origin'), '*');
+  const miss = await worker.fetch(new Request('https://far.test/cg/no-such-coin.json'), env, {});
+  assert.equal(miss.status, 404);
+  assert.equal((await miss.json()).error, 'not_found');
+  const info = await (await worker.fetch(new Request('https://far.test/mcp.json'), env, {})).json();
+  assert.equal(info.registryName, 'com.0xcounting/far');
 });
