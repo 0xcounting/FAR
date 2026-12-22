@@ -5,6 +5,7 @@
 import { mkdirSync, writeFileSync, rmSync, readFileSync, statSync, readdirSync, copyFileSync, existsSync } from 'node:fs';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
+import { execFileSync } from 'node:child_process';
 import { loadSources } from './lib/sources.js';
 import { slug, caipPath, isDegenerateSlug } from './lib/slug.js';
 import { buildCaip19 } from './lib/caip.js';
@@ -23,14 +24,28 @@ const t0 = Date.now();
 // Date.now() made two builds of an identical tree produce different roots,
 // which would have quietly destroyed the one property the root exists to
 // provide. This is the reproducible-builds convention: honour SOURCE_DATE_EPOCH
-// if the caller sets one, otherwise use the newest input file's mtime.
+// if the caller sets one, otherwise use the time of the last COMMIT that changed
+// an input, and only outside git the newest input file's mtime.
+//
+// Commit time, not mtime, because a fresh checkout (every CI and deploy run)
+// stamps every file with the checkout time. The published `version` then read
+// as the build date, and a registry whose data was two months old announced
+// itself as today's. `version` is the date the data last changed.
+const INPUTS = ['data/sources', 'data/platforms.json', 'data/natives.json', 'data/chains.json'];
 function buildEpochMs() {
   if (process.env.SOURCE_DATE_EPOCH) return Number(process.env.SOURCE_DATE_EPOCH) * 1000;
-  const inputs = [
+  try {
+    const dirty = execFileSync('git', ['status', '--porcelain', '--', ...INPUTS], { encoding: 'utf8' }).trim();
+    if (!dirty) {
+      const t = execFileSync('git', ['log', '-1', '--format=%ct', '--', ...INPUTS], { encoding: 'utf8' }).trim();
+      if (t) return Number(t) * 1000;
+    }
+  } catch { /* not a git checkout: fall through to mtimes */ }
+  const files = [
     ...readdirSync('data/sources').map((f) => `data/sources/${f}`),
     'data/platforms.json', 'data/natives.json', 'data/chains.json',
   ];
-  return Math.max(...inputs.map((f) => statSync(f).mtimeMs));
+  return Math.max(...files.map((f) => statSync(f).mtimeMs));
 }
 const BUILD_EPOCH_MS = buildEpochMs();
 const GENERATED = new Date(BUILD_EPOCH_MS).toISOString();
