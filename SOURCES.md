@@ -112,11 +112,18 @@ re-downloading anything upstream.
 ## 0xcounting.com production ingest
 
 - **What:** a slimmed platform↔chain table (`chainId`, `name`, `nativeSymbol`,
-  and the two CoinGecko slugs) contributed from the production ingest pipeline
-  at [0xcounting.com](https://0xcounting.com). Used as `high`-confidence
+  the two CoinGecko slugs, and `caip2`) contributed from the production ingest
+  pipeline at [0xcounting.com](https://0xcounting.com). Used as `high`-confidence
   evidence because those mappings are exercised against live chain data daily
   rather than matched on a name. Vendored as
   `data/sources/core-chains.json.gz`, so this repository builds standalone.
+- **Refresh:** `node scripts/import-core-chains.js --core <core>/data/registries/chains.json`.
+  It copies only the allowlisted fields above (the upstream table's free-text
+  columns are private and never leave it), skips chains the pipeline registers
+  without ingesting, raises agreeing EVM mappings to `high`, adds the evidence
+  line to agreeing non-EVM entries without changing their confidence (theirs is
+  about an unratified asset namespace, which production use does not settle),
+  and prints disagreements for a person instead of resolving them.
 - **Caveat recorded in code:** the upstream table assigns *synthetic* chain IDs
   ≥ 2×10⁹ to non-EVM chains for its own internal keying. Those are not EIP-155
   IDs, and `scripts/gen-platforms.js` explicitly skips them: passing one through
