@@ -73,6 +73,12 @@ jobs:
             fs.writeFileSync("/tmp/fresh/slip44.json", JSON.stringify(rows));'
           gzip -9 -n -c /tmp/fresh/slip44.json > /tmp/fresh/slip44.json.gz && rm /tmp/fresh/slip44.json
 
+      # One build date for every build in this job: the fetch time. The
+      # freshly fetched inputs are uncommitted, and dating them by file mtime
+      # made the determinism check depend on which step last touched a file.
+      - name: pin the build date
+        run: echo "SOURCE_DATE_EPOCH=$(date -u +%s)" >> "$GITHUB_ENV"
+
       - name: replace snapshots and rebuild
         run: |
           for f in /tmp/fresh/*.gz; do cp "$f" "data/sources/$(basename "$f")"; done

@@ -83,6 +83,9 @@ test('update-history refuses an implausible mass delisting', () => {
   // HEAD vs HEAD drops nothing, so a 0% limit passes; the refusal path is the
   // same comparison with dropped > limit, covered by running against an older
   // snapshot when one exists.
-  const ok = (() => { try { execFileSync('node', ['scripts/update-history.js', '--prev', 'HEAD', '--next', 'HEAD', '--date', '2026-12-22', '--max-drop', '0'], { stdio: 'pipe' }); return true; } catch { return false; } })();
+  // Writes to a temp copy: a test must never touch the tree it is testing
+  // (rewriting data/history.json moved the build date mid-refresh once).
+  const out = join(mkdtempSync(join(tmpdir(), 'far-history-')), 'history.json');
+  const ok = (() => { try { execFileSync('node', ['scripts/update-history.js', '--prev', 'HEAD', '--next', 'HEAD', '--date', '2026-12-22', '--max-drop', '0', '--history', out], { stdio: 'pipe' }); return true; } catch { return false; } })();
   assert.ok(ok);
 });

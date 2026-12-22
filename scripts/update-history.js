@@ -1,7 +1,7 @@
 // Folds the change between two upstream snapshots into data/history.json, so
 // every route the registry has published keeps resolving. See src/lib/history.js.
 //
-//   node scripts/update-history.js --prev <git-rev> [--next <git-rev>] --date YYYY-MM-DD
+//   node scripts/update-history.js --prev <git-rev> [--next <git-rev>] --date YYYY-MM-DD [--history <path>]
 //
 // --prev is the snapshot that was published (normally HEAD, before a refresh
 // commits new files). --next defaults to the files in the working tree, which
@@ -32,7 +32,7 @@ const read = (rev, path) => JSON.parse(gunzipSync(rev
   : readFileSync(path)));
 const snapshot = (rev) => ({ coins: read(rev, FILES.coins), platforms: read(rev, FILES.platforms) });
 
-const path = 'data/history.json';
+const path = arg('--history') ?? 'data/history.json';
 const before = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : EMPTY_HISTORY;
 const prev = snapshot(prevRev);
 const next = snapshot(nextRev);
