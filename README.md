@@ -133,8 +133,10 @@ chain it exists on) and `related`:
 ## As an MCP server
 
 For agents, FAR is also a remote [Model Context Protocol](https://modelcontextprotocol.io)
-server (Streamable HTTP, no key, read-only), named `com.0xcounting/far` for the
-MCP Registry ([`mcp/server.json`](mcp/server.json)). It holds no data of its own: every tool call reads the same
+server at **`https://far.0xcounting.com/mcp`** (Streamable HTTP, no key,
+read-only), named `com.0xcounting/far` for the MCP Registry
+([`mcp/server.json`](mcp/server.json)). The same hostname also serves this whole
+registry: `https://far.0xcounting.com/cg/tether.json` works like the GitHub Pages URL. It holds no data of its own: every tool call reads the same
 static files described above, trimmed to fit a model's context.
 
 | Tool | Answers |
