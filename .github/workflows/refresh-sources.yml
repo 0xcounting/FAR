@@ -14,7 +14,10 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
+      # Full history: build.js dates the registry by the last commit that
+      # changed its inputs, which a shallow clone cannot see.
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
 
@@ -73,6 +76,14 @@ jobs:
           # so the refresh must carry the regenerated table itself.
           node scripts/update-readme-stats.js
 
+      # The PR this opens is authored by github-actions[bot], and the repo's
+      # "approve workflows from first-time contributors" setting holds the PR's
+      # own CI run until a maintainer clicks "Approve and run". Run the tests
+      # here too, so the refresh is known-good before anyone looks, and ask the
+      # maintainer for review so it does not sit unseen (Nov and Dec 2026 did).
+      - name: test the refreshed build
+        run: npm test
+
       - name: open a pull request
         uses: peter-evans/create-pull-request@v6
         with:
@@ -81,4 +92,6 @@ jobs:
           title: 'chore: refresh upstream snapshots'
           body-path: /tmp/build.log
           labels: sources
+          reviewers: okwme
+          assignees: okwme
           delete-branch: true

@@ -21,7 +21,10 @@ jobs:
       root: ${{ steps.build.outputs.root }}
       version: ${{ steps.build.outputs.version }}
     steps:
+      # Full history: build.js dates the registry by the last commit that
+      # changed its inputs, which a shallow clone cannot see.
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: node src/validate.js
