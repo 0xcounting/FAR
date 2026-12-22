@@ -116,3 +116,16 @@ test('every other GET mirrors the registry, so the hostname is also the website'
   const info = await (await worker.fetch(new Request('https://far.test/mcp.json'), env, {})).json();
   assert.equal(info.registryName, 'com.0xcounting/far');
 });
+
+test('delisted coins resolve, are marked, and rank last', async () => {
+  const { readFileSync, existsSync } = await import('node:fs');
+  if (!existsSync('data/history.json')) return;
+  const h = JSON.parse(readFileSync('data/history.json', 'utf8'));
+  const [id, last] = Object.entries(h.coins)[0];
+  const r = await call('lookup_asset', { coingecko_id: id });
+  assert.equal(r.isError, false);
+  assert.equal(r.structuredContent.asset.delisted.since, last.delistedSince);
+  const g = (await call('find_assets', { query: last.symbol, limit: 100 })).structuredContent.assets;
+  const firstDelisted = g.findIndex((a) => a.delistedSince);
+  if (firstDelisted >= 0) assert.ok(g.slice(firstDelisted).every((a) => a.delistedSince), 'delisted entries come after listed ones');
+});

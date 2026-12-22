@@ -1,9 +1,10 @@
 name: refresh-sources
 on:
   schedule:
-    # Upstream lists change continuously; once a month keeps the registry
-    # current without churning the Merkle root for every small edit.
-    - cron: '0 4 5 * *'
+    # Daily: as current as upstream. Each run rebuilds the one rolling PR
+    # (branch refresh/sources) on top of main, so an unmerged refresh is
+    # replaced by the newer one, never stacked.
+    - cron: '0 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -70,6 +71,10 @@ jobs:
       - name: replace snapshots and rebuild
         run: |
           for f in /tmp/fresh/*.gz; do cp "$f" "data/sources/$(basename "$f")"; done
+          # Routes are permanent: whatever upstream delisted, renamed or dropped
+          # since the committed snapshot goes into data/history.json, and the
+          # build keeps serving it marked as such.
+          node scripts/update-history.js --prev HEAD --date "$(date -u +%F)"
           node src/validate.js
           node src/build.js | tee /tmp/build.log
           # ci.yml fails any commit whose README stats lag dist/index.json,
@@ -84,11 +89,20 @@ jobs:
       - name: test the refreshed build
         run: npm test
 
+      # Routes are permanent (GOVERNANCE.md, Stability). Fails if this build
+      # would stop serving any path the live registry serves today.
+      - name: no published route disappears
+        run: node scripts/check-routes.js --previous https://0xcounting.github.io/FAR/manifest.json
+
       - name: open a pull request
         uses: peter-evans/create-pull-request@v6
         with:
           branch: refresh/sources
           commit-message: 'chore: refresh upstream snapshots'
+          add-paths: |
+            data/sources
+            data/history.json
+            README.md
           title: 'chore: refresh upstream snapshots'
           body-path: /tmp/build.log
           labels: sources

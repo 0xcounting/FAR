@@ -23,9 +23,18 @@ const arr = (items, description) => ({ type: 'array', items, ...(description ? {
 
 const envelope = {
   registry: { type: 'string', const: 'far' },
-  version: { type: 'string', description: 'Release date, YYYY-MM-DD. Same across every file of one build.' },
+  version: { type: 'string', description: 'Date the registry\'s data last changed (the last commit to its inputs), YYYY-MM-DD. Same across every file of one build.' },
   docs: { type: 'string', format: 'uri' },
 };
+
+const delisted = obj({
+  since: { type: 'string', description: 'YYYY-MM-DD: the refresh in which the upstream list was first seen without it.' },
+  by: { type: 'string', enum: ['coingecko'], description: 'Which upstream list dropped it.' },
+}, ['since', 'by'], 'Present when upstream no longer lists this. Routes are permanent: the record keeps resolving, and this says it is historical. Absent on everything currently listed.');
+const former = (field) => arr(obj({
+  [field]: S.str,
+  until: { type: 'string', description: 'YYYY-MM-DD: the refresh in which the change was first seen.' },
+}, [field, 'until']), `Earlier ${field}s of this asset. It stays listed under the old /${field}/ route, which is why it can appear in a group its current ${field} does not match.`);
 
 const deployment = obj({
   caip19: S.caip19, caip2: S.caip2, chainName: S.nstr,
@@ -34,6 +43,7 @@ const deployment = obj({
   address: { ...S.nstr, description: 'Contract address or asset id on that chain. Null for a native unit of account (assetNamespace slip44).' },
   native: { ...S.bool, description: 'Present and true when this is the chain\'s native unit of account.' },
   confidence: S.confidence,
+  delisted,
   verified: obj({
     method: { type: 'string', enum: ['ics20-denom-trace'] },
     rule: S.str,
@@ -52,6 +62,9 @@ const family = obj({
 
 const asset = obj({
   coingeckoId: S.str, name: S.str, symbol: S.str,
+  delisted,
+  formerNames: former('name'),
+  formerSymbols: former('symbol'),
   deployments: arr(deployment, 'One entry per chain the asset exists on. Ordered by how much of the registry lives on that chain.'),
   related: obj({ sameName: arr(S.str), sameSymbol: arr(S.str) }, null, 'Other CoinGecko ids that collide with this one.'),
   family,

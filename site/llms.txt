@@ -4,6 +4,8 @@
 
 Names and tickers are not unique. The /name and /symbol routes therefore return a GROUP of distinct assets, and each asset carries a `family` field saying whether it is the canonical asset others are named after, a self-declared wrapper of one, or standalone. Use it to pick the right USDC out of sixty.
 
+Routes are permanent. An asset CoinGecko has delisted still resolves and carries `delisted: {since, by}`; a renamed asset stays under its old /name route and carries `formerNames`. Data is refreshed from upstream daily; `version` is the date the data last changed.
+
 To use it: fetch `index.json` for live counts and the route list, then fetch the route you need. Prefer one file per query over the bulk dump unless you need the whole registry. CoinGecko ids and CAIP-19s are case-sensitive as published; names and tickers are looked up by slug (lowercased, punctuation to `-`).
 
 ## Start here

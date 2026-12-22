@@ -80,8 +80,31 @@ for (const c of src.coingeckoCoins) {
     deployments: [],
   });
 }
+// Routes are permanent (GOVERNANCE.md). data/history.json remembers what the
+// current snapshot no longer says -- delisted coins, former names and symbols,
+// dropped contracts -- so every route ever published keeps resolving, with the
+// change stated on the record rather than a 404. See src/lib/history.js.
+const history = readOptional('data/history.json', { coins: {}, formerNames: {}, formerSymbols: {}, retiredDeployments: [] });
+const DELISTED_BY = 'coingecko';
+for (const [id, h] of Object.entries(history.coins)) {
+  if (coinsById.has(id)) continue;
+  coinsById.set(id, {
+    coingeckoId: id,
+    name: h.name,
+    symbol: (h.symbol ?? '').toUpperCase(),
+    deployments: [],
+    delisted: { since: h.delistedSince, by: DELISTED_BY },
+  });
+}
+for (const [field, map] of [['formerNames', history.formerNames], ['formerSymbols', history.formerSymbols]]) {
+  for (const [id, list] of Object.entries(map)) {
+    const coin = coinsById.get(id);
+    if (coin) coin[field] = list;
+  }
+}
 
-const stats = { platformMissing: new Map(), addressRejected: new Map(), deployments: 0 };
+const stats = { platformMissing: new Map(), addressRejected: new Map(), deployments: 0, retiredDeployments: 0 };
+const liveCaip19 = new Set();
 for (const row of src.coingeckoPlatforms) {
   const coin = coinsById.get(row.coinId);
   if (!coin) continue;
@@ -101,7 +124,29 @@ for (const row of src.coingeckoPlatforms) {
     address: built.address,
     confidence: p.confidence,
   });
+  liveCaip19.add(built.caip19);
   stats.deployments++;
+}
+// Contracts upstream no longer lists for a coin. The /caip route keeps
+// answering, marked delisted -- unless the same CAIP-19 now belongs to a live
+// listing, which then owns the route.
+for (const row of history.retiredDeployments) {
+  const coin = coinsById.get(row.coinId);
+  const p = platformTable.platforms[row.platform];
+  if (!coin || !p) continue;
+  const built = buildCaip19(p, row.identity);
+  if (!built || liveCaip19.has(built.caip19) || coin.deployments.some((d) => d.caip19 === built.caip19)) continue;
+  coin.deployments.push({
+    caip19: built.caip19,
+    caip2: p.caip2,
+    chainName: chainNames.get(p.caip2) ?? null,
+    coingeckoPlatform: row.platform,
+    assetNamespace: built.assetNamespace,
+    address: built.address,
+    confidence: p.confidence,
+    delisted: { since: row.since, by: DELISTED_BY },
+  });
+  stats.retiredDeployments++;
 }
 // Native units of account have no contract address and so never appear in the
 // platform list. Without this pass "bitcoin" and "ethereum" — the two most
@@ -182,6 +227,23 @@ for (const coin of coinsById.values()) {
     sameSymbol: others(bySymbol, symKey, coin.coingeckoId),
   };
 }
+// A renamed coin stays listed under its old /name and /symbol routes (after
+// `related`, which describes the present). Its record carries formerNames /
+// formerSymbols, which says why it is in a group its name does not match.
+let formerRoutes = 0;
+for (const [map, field, key] of [[byName, 'formerNames', 'name'], [bySymbol, 'formerSymbols', 'symbol']]) {
+  const touched = new Set();
+  for (const coin of coinsById.values()) {
+    for (const e of coin[field] ?? []) {
+      const k = slug(e[key]);
+      if (k === slug(coin[key]) || isDegenerateSlug(k)) continue;
+      if (!map.has(k)) { map.set(k, []); formerRoutes++; }
+      const g = map.get(k);
+      if (!g.includes(coin)) { g.push(coin); touched.add(k); }
+    }
+  }
+  for (const k of touched) sortGroup(map.get(k));
+}
 
 // -------------------------------------------------------------------- emit --
 rmSync(OUT, { recursive: true, force: true });
@@ -195,8 +257,13 @@ const emitRaw = (path, body) => {
 const emit = (path, value) => emitRaw(path, Buffer.from(JSON.stringify(value)));
 
 const meta = () => ({ registry: 'far', version: REGISTRY_VERSION, docs: 'https://github.com/0xcounting/FAR' });
+// delisted / formerNames / formerSymbols are absent (not null) on the records
+// they do not apply to, so the shape of every existing record is unchanged.
 const compact = (c) => ({
   coingeckoId: c.coingeckoId, name: c.name, symbol: c.symbol,
+  ...(c.delisted ? { delisted: c.delisted } : {}),
+  ...(c.formerNames ? { formerNames: c.formerNames } : {}),
+  ...(c.formerSymbols ? { formerSymbols: c.formerSymbols } : {}),
   deployments: c.deployments,
   related: c.related, family: c.family,
 });
@@ -254,6 +321,7 @@ files.push({ path: 'far.json.gz', sha256: sha256(bigGz), bytes: bigGz.length });
 // the page does not use.
 const searchIndex = [...coinsById.values()].map((a) => {
   const r = { i: a.coingeckoId, n: a.name, s: a.symbol, f: a.family.family[0] };
+  if (a.delisted) r.x = 1;
   const d = a.deployments.map((x) => [x.caip19, x.chainName || '']);
   if (d.length) r.d = d;
   return r;
@@ -311,6 +379,10 @@ const counts = {
   deployments: stats.deployments + (stats.natives ?? 0),
   nativeIdentities: stats.natives ?? 0,
   coinsResolvable: [...coinsById.values()].filter((c) => c.deployments.length).length,
+  // Kept resolving from data/history.json (routes are permanent).
+  coinsDelisted: [...coinsById.values()].filter((c) => c.delisted).length,
+  deploymentsDelisted: stats.retiredDeployments,
+  formerNameRoutes: formerRoutes,
   family: familyCounts,
   // Chains that actually carry a deployment. `platformsMapped` counts platform
   // ROWS, including ones under which no asset resolved, so it overstates the
@@ -447,13 +519,17 @@ function groupBy(iter, keyFn) {
   // bridge is the same asset. A wrapper of the head is more relevant to someone
   // asking "which USDC", not less. The `family` field still says which is
   // which.
-  for (const g of m.values()) {
-    g.sort((a, b) =>
-      (a.family.family === 'canonical' ? 0 : 1) - (b.family.family === 'canonical' ? 0 : 1) ||
-      b.family.citedBy - a.family.citedBy ||
-      (a.coingeckoId < b.coingeckoId ? -1 : a.coingeckoId > b.coingeckoId ? 1 : 0));
-  }
+  for (const g of m.values()) sortGroup(g);
   return m;
+}
+// Delisted coins sink below everything still listed: they stay findable, but
+// are rarely what the caller means.
+function sortGroup(g) {
+  g.sort((a, b) =>
+    (a.delisted ? 1 : 0) - (b.delisted ? 1 : 0) ||
+    (a.family.family === 'canonical' ? 0 : 1) - (b.family.family === 'canonical' ? 0 : 1) ||
+    b.family.citedBy - a.family.citedBy ||
+    (a.coingeckoId < b.coingeckoId ? -1 : a.coingeckoId > b.coingeckoId ? 1 : 0));
 }
 function others(map, key, self) {
   return (map.get(key) ?? []).map((c) => c.coingeckoId).filter((id) => id !== self);

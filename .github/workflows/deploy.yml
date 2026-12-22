@@ -34,6 +34,11 @@ jobs:
           echo "root=$(node -e "console.log(require('./dist/manifest.json').merkleRoot)")" >> $GITHUB_OUTPUT
           echo "version=$(node -e "console.log(require('./dist/manifest.json').version)")" >> $GITHUB_OUTPUT
 
+      # Routes are permanent (GOVERNANCE.md, Stability). Fails if this build
+      # would stop serving any path the live registry serves today.
+      - name: no published route disappears
+        run: node scripts/check-routes.js --previous https://0xcounting.github.io/FAR/manifest.json
+
       # GitHub Pages applies no file-count limit, which is why it is the
       # canonical origin: the dump is ~79k files and Cloudflare Workers Static
       # Assets caps at 20,000 on the free plan and 100,000 on paid.

@@ -42,16 +42,16 @@ one file (`/far.json.gz`) if you would rather hold it locally.
 <!-- BUILD-STATS:START -->
 | | |
 |---|---|
-| CoinGecko coins | 21,894 |
-| — resolvable to at least one CAIP-19 | 21,006 (95.9%) |
-| CAIP-19 identities | 41,922 across 295 chains |
+| CoinGecko coins | 23,441 |
+| — resolvable to at least one CAIP-19 | 22,464 (95.8%) |
+| CAIP-19 identities | 40,764 across 295 chains |
 | Native units of account | 41 chain identities |
 | CoinGecko platforms mapped to CAIP-2 | 307 |
 | — still unmapped | 10 |
 | Chains named by CAIP-2 independent of a CoinGecko platform | 223 |
 | ICS-20 vouchers verified by recomputing their hash | 7,938 |
-| — placed on a CoinGecko coin / already listed / origin asset has no CoinGecko id | 4,580 / 127 / 3,231 |
-| Published files | 101,541 |
+| — placed on a CoinGecko coin / already listed / origin asset has no CoinGecko id | 4,584 / 128 / 3,226 |
+| Published files | 107,888 |
 <!-- BUILD-STATS:END -->
 
 ## Read this before you trust a chain
@@ -91,6 +91,28 @@ For Cosmos, Tron, Aptos, Sui, Algorand, Tezos, NEAR and Cardano, **this registry
 is choosing a namespace that no standard has blessed**. Those choices are marked
 `low`, documented in each entry's `note`, and are exactly the kind of thing the
 dispute process exists to change.
+
+## When upstream drops something
+
+The upstream lists are refreshed daily, and they only describe the present. When
+CoinGecko delists a coin, renames one or drops a contract, FAR does **not** drop
+the route: every URL it has ever published keeps resolving.
+
+- A delisted coin keeps `/cg/<id>.json` and its `/caip/...` routes. The record
+  carries `"delisted": { "since": "YYYY-MM-DD", "by": "coingecko" }`, and it sorts
+  last in its `/name` and `/symbol` groups.
+- A renamed coin stays listed under its old `/name/` (or `/symbol/`) route and
+  carries `formerNames` / `formerSymbols`, which says why it is in that group.
+- A contract upstream no longer lists for a coin keeps its `/caip/` route, with
+  `delisted` on that deployment, unless the same CAIP-19 now belongs to a listed
+  coin, which then owns it.
+
+`data/history.json` records all of this. The refresh job writes it by comparing
+each new snapshot with the last committed one (`scripts/update-history.js`), and
+CI fails any build that would stop serving a path the live registry serves
+(`scripts/check-routes.js`).
+
+`version` is the date the registry's data last changed, not the build date.
 
 ## Verifying what you fetched
 
