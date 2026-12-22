@@ -611,8 +611,9 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "xdc-address",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "hand-reviewed against ethereum-lists/chains: XDC Network"
       ],
       "note": null
@@ -820,8 +821,9 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "hand-reviewed against ethereum-lists/chains: Ethereum Classic"
       ],
       "note": null
@@ -930,8 +932,9 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "medium",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "hand-reviewed against ethereum-lists/chains: Robinhood Chain"
       ],
       "note": "Robinhood Chain. Carries tokenized equities, not crypto-native assets."
@@ -1029,11 +1032,12 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: Ronin Mainnet"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "metis-andromeda": {
       "caip2": "eip155:1088",
@@ -1051,11 +1055,12 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: Aurora Mainnet"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "soneium": {
       "caip2": "eip155:1868",
@@ -1117,22 +1122,24 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: Fuse Mainnet"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "megaeth": {
       "caip2": "eip155:4326",
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: MegaETH Mainnet"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "cronos-zkevm": {
       "caip2": "eip155:388",
@@ -1227,11 +1234,12 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: Stable Mainnet"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "meter": {
       "caip2": "eip155:82",
@@ -1249,22 +1257,24 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: peaq"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "apechain": {
       "caip2": "eip155:33139",
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: ApeChain"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "evmos": {
       "caip2": "eip155:9001",
@@ -1293,11 +1303,12 @@
       "assetNamespace": "erc20",
       "nativeAsset": null,
       "addressFormat": "evm-lowercase",
-      "confidence": "low",
+      "confidence": "high",
       "evidence": [
+        "0xcounting.com production ingest (chain table)",
         "ethereum-lists/chains unique name match: MemeCore"
       ],
-      "note": "Auto-matched on name alone. Not human-verified — see CONTRIBUTING.md \"Confirming a low-confidence platform\"."
+      "note": null
     },
     "citrea": {
       "caip2": "eip155:4114",
@@ -1982,7 +1993,8 @@
       "addressFormat": "sui-struct",
       "confidence": "low",
       "evidence": [
-        "ChainAgnostic/namespaces sui/caip2.md (^sui:(mainnet|testnet|devnet)$)"
+        "ChainAgnostic/namespaces sui/caip2.md (^sui:(mainnet|testnet|devnet)$)",
+        "0xcounting.com production ingest (chain table)"
       ]
     },
     "elrond": {
@@ -2036,7 +2048,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2047,7 +2060,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2058,7 +2072,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2069,7 +2084,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2080,7 +2096,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2102,7 +2119,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2113,7 +2131,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -2124,7 +2143,8 @@
       "addressFormat": "cosmos-denom",
       "confidence": "medium",
       "evidence": [
-        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
+        "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)",
+        "0xcounting.com production ingest (chain table)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, tokenfactory for factory/ denoms, native otherwise. All four are provisional."
     },
@@ -3931,6 +3951,17 @@
         "ChainAgnostic/namespaces cosmos/caip2.md (reference = the chain-id)"
       ],
       "note": "No ratified CAIP-19 for Cosmos. The asset namespace is chosen per identity — ics20 for ibc/ denoms, cw20 for contract addresses, factory for factory/ denoms, bank otherwise. All four are provisional. Added because CoinGecko files no token deployments under this platform, so the coin->platform map never surfaced it; the chain and its native coin are nonetheless CoinGecko assets."
+    },
+    "arc": {
+      "caip2": "eip155:5042",
+      "assetNamespace": "erc20",
+      "nativeAsset": null,
+      "addressFormat": "evm-lowercase",
+      "confidence": "high",
+      "evidence": [
+        "0xcounting.com production ingest (chain table)"
+      ],
+      "note": null
     }
   },
   "unmapped": {
