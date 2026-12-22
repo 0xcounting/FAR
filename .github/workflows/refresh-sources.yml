@@ -85,6 +85,9 @@ jobs:
           # ci.yml fails any commit whose README stats lag dist/index.json,
           # so the refresh must carry the regenerated table itself.
           node scripts/update-readme-stats.js
+          # README.md is itself published (README.md, llms-full.txt), so build
+          # again: what is tested, checked and landed is the final tree.
+          node src/build.js > /dev/null
 
       # Everything ci.yml checks, here, because this job lands on main itself
       # and a push made with GITHUB_TOKEN starts no other workflow.

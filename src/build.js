@@ -31,7 +31,7 @@ const t0 = Date.now();
 // stamps every file with the checkout time. The published `version` then read
 // as the build date, and a registry whose data was two months old announced
 // itself as today's. `version` is the date the data last changed.
-const INPUTS = ['data/sources', 'data/platforms.json', 'data/natives.json', 'data/chains.json'];
+const INPUTS = ['data/sources', 'data/platforms.json', 'data/natives.json', 'data/chains.json', 'data/history.json'];
 function buildEpochMs() {
   if (process.env.SOURCE_DATE_EPOCH) return Number(process.env.SOURCE_DATE_EPOCH) * 1000;
   try {
@@ -44,6 +44,7 @@ function buildEpochMs() {
   const files = [
     ...readdirSync('data/sources').map((f) => `data/sources/${f}`),
     'data/platforms.json', 'data/natives.json', 'data/chains.json',
+    ...(existsSync('data/history.json') ? ['data/history.json'] : []),
   ];
   return Math.max(...files.map((f) => statSync(f).mtimeMs));
 }
