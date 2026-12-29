@@ -636,6 +636,11 @@
    "symbol": "pencil",
    "delistedSince": "2026-12-22"
   },
+  "ansem-army": {
+   "name": "ANSEM ARMY",
+   "symbol": "🐂🀄️",
+   "delistedSince": "2026-12-29"
+  },
   "ant-investors": {
    "name": "Ant Investors",
    "symbol": "ants",
@@ -5051,6 +5056,11 @@
    "symbol": "fuku",
    "delistedSince": "2026-12-22"
   },
+  "fuku-3": {
+   "name": "Fuku",
+   "symbol": "fuku",
+   "delistedSince": "2026-12-29"
+  },
   "full-sail": {
    "name": "Full Sail",
    "symbol": "sail",
@@ -5725,6 +5735,11 @@
    "name": "Hanu Yokia",
    "symbol": "hanu",
    "delistedSince": "2026-10-08"
+  },
+  "happy-hour": {
+   "name": "Happy Hour",
+   "symbol": "hh",
+   "delistedSince": "2026-12-29"
   },
   "hapticai": {
    "name": "HapticAI",
@@ -7566,6 +7581,11 @@
    "symbol": "maha",
    "delistedSince": "2026-12-22"
   },
+  "make-holding-great-again": {
+   "name": "MAKE HOLDING GREAT AGAIN",
+   "symbol": "mhga",
+   "delistedSince": "2026-12-29"
+  },
   "make-penguin-great-again": {
    "name": "Make Penguin Great Again",
    "symbol": "mpga",
@@ -9066,6 +9086,11 @@
    "symbol": "$org",
    "delistedSince": "2026-12-22"
   },
+  "official-usa-token": {
+   "name": "Official USA Token",
+   "symbol": "usa",
+   "delistedSince": "2026-12-29"
+  },
   "oh-my-god": {
    "name": "OH MY GOD",
    "symbol": "omg",
@@ -9130,6 +9155,11 @@
    "name": "LumiWave",
    "symbol": "lwa",
    "delistedSince": "2026-12-22"
+  },
+  "onchain-summer": {
+   "name": "Onchain Summer",
+   "symbol": "summer",
+   "delistedSince": "2026-12-29"
   },
   "oncology-network": {
    "name": "Oncology Network",
@@ -9630,6 +9660,11 @@
    "name": "PHT Stablecoin",
    "symbol": "pht",
    "delistedSince": "2026-12-22"
+  },
+  "phteven": {
+   "name": "Phteven",
+   "symbol": "phteve",
+   "delistedSince": "2026-12-29"
   },
   "phunk-vault-nftx": {
    "name": "PHUNK Vault (NFTX)",
@@ -10576,6 +10611,11 @@
    "symbol": "berry",
    "delistedSince": "2026-12-22"
   },
+  "rentible": {
+   "name": "Rentible",
+   "symbol": "rnb",
+   "delistedSince": "2026-12-29"
+  },
   "reploy": {
    "name": "Reploy",
    "symbol": "rai",
@@ -10705,6 +10745,11 @@
    "name": "RiverBoat",
    "symbol": "rib",
    "delistedSince": "2026-12-22"
+  },
+  "rizz-3": {
+   "name": "RIZZ",
+   "symbol": "rizz",
+   "delistedSince": "2026-12-29"
   },
   "rloop": {
    "name": "rLoop",
@@ -11956,6 +12001,11 @@
    "symbol": "stiota",
    "delistedSince": "2026-12-22"
   },
+  "staked-loop": {
+   "name": "Staked LOOP",
+   "symbol": "stloop",
+   "delistedSince": "2026-12-29"
+  },
   "staked-stream-usd": {
    "name": "Staked Stream USD",
    "symbol": "xusd",
@@ -13101,6 +13151,11 @@
    "symbol": "translate",
    "delistedSince": "2026-12-22"
   },
+  "trax": {
+   "name": "TRAX",
+   "symbol": "trax",
+   "delistedSince": "2026-12-29"
+  },
   "traxx": {
    "name": "Traxx",
    "symbol": "traxx",
@@ -13836,6 +13891,11 @@
    "symbol": "waa",
    "delistedSince": "2026-12-22"
   },
+  "wagmicoin": {
+   "name": "WAGMICOIN",
+   "symbol": "wagmi",
+   "delistedSince": "2026-12-29"
+  },
   "wagyuswap": {
    "name": "WagyuSwap",
    "symbol": "wag",
@@ -13916,6 +13976,11 @@
    "symbol": "west",
    "delistedSince": "2026-12-22"
   },
+  "waves-exchange": {
+   "name": "WX Network Token",
+   "symbol": "wx",
+   "delistedSince": "2026-12-29"
+  },
   "wax-bridged-usdc-wax": {
    "name": "Wax Bridged USDC (Wax)",
    "symbol": "waxusdc",
@@ -13995,6 +14060,11 @@
    "name": "WeWay",
    "symbol": "wwy",
    "delistedSince": "2026-12-22"
+  },
+  "whale-testicle-fart": {
+   "name": "Whale Testicle Fart",
+   "symbol": "wtf",
+   "delistedSince": "2026-12-29"
   },
   "whaleai": {
    "name": "WhaleAI",
@@ -18306,6 +18376,12 @@
   },
   {
    "platform": "base",
+   "identity": "0x8235edf32a1e10bd1867ad622915ab613664cba3",
+   "coinId": "happy-hour",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "base",
    "identity": "0x8300e8e6b258147972972dbcf87719da7b817a9c",
    "coinId": "pat",
    "since": "2026-12-28"
@@ -19284,6 +19360,12 @@
   },
   {
    "platform": "base",
+   "identity": "0xe10c9e9d5d8005cde4fcc5e635614665de736148",
+   "coinId": "fuku-3",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "base",
    "identity": "0xe19e7429ab6c1f9dd391faa88fbb940c7d22f18f",
    "coinId": "mio",
    "since": "2026-12-22"
@@ -19473,6 +19555,12 @@
    "identity": "0xf7178122a087ef8f5c7bea362b7dabe38f20bf05",
    "coinId": "omni-exchange-token",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0xf7ccb8a6e3400eb8eb0c47619134f7516e025215",
+   "coinId": "onchain-summer",
+   "since": "2026-12-29"
   },
   {
    "platform": "base",
@@ -23472,6 +23560,12 @@
   },
   {
    "platform": "ethereum",
+   "identity": "0x20a62aca58526836165ca53fe67dd884288c8abf",
+   "coinId": "rentible",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "ethereum",
    "identity": "0x226676c9e15be689817f5ae44863f0811181a5ae",
    "coinId": "dewa-go",
    "since": "2026-12-23"
@@ -24309,6 +24403,12 @@
    "identity": "0x5f0e628b693018f639d10e4a4f59bd4d8b2b6b44",
    "coinId": "whiteheart",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ethereum",
+   "identity": "0x5f4ab80c2c7755d565371236f090597921d18ee5",
+   "coinId": "wagmicoin",
+   "since": "2026-12-29"
   },
   {
    "platform": "ethereum",
@@ -27300,6 +27400,12 @@
   },
   {
    "platform": "hyperevm",
+   "identity": "0x502ee789b448aa692901fe27ab03174c90f07dd1",
+   "coinId": "staked-loop",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "hyperevm",
    "identity": "0x68f3ddee8bae33691e7cd0372984fd857e842760",
    "coinId": "t-mobile-xstock",
    "since": "2026-12-22"
@@ -27441,6 +27547,12 @@
    "identity": "eayyd-iiaaa-aaaah-adtea-cai",
    "coinId": "internet-doge",
    "since": "2026-12-25"
+  },
+  {
+   "platform": "internet-computer",
+   "identity": "ecu3s-hiaaa-aaaaq-aacaq-cai",
+   "coinId": "trax",
+   "since": "2026-12-29"
   },
   {
    "platform": "internet-computer",
@@ -32958,6 +33070,12 @@
   },
   {
    "platform": "solana",
+   "identity": "ACXK4KmfXrf93e3AEo1ZiGDDDpcBpNEnWVxy9BHFpump",
+   "coinId": "make-holding-great-again",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "solana",
    "identity": "ACu1RKQWdXAyoXvKzfSDsFKCqGfyBxngXq8YnmBPGomj",
    "coinId": "morph",
    "since": "2026-12-22"
@@ -34182,6 +34300,12 @@
   },
   {
    "platform": "solana",
+   "identity": "DhRQWsiP53gVXnG8KQwq63Uo1FvouRpVNL8536tsVD5H",
+   "coinId": "phteven",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "solana",
    "identity": "DjUeSoWmxfVx3Lq6y7a4kUH8WNaKZNuqEFWxfwgypump",
    "coinId": "casual-sloths",
    "since": "2026-12-22"
@@ -34392,6 +34516,12 @@
   },
   {
    "platform": "solana",
+   "identity": "EPD8jj7bVhNh3o7Wx1XZ39aaacSki8p2ABaN61yhUnBh",
+   "coinId": "ansem-army",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "solana",
    "identity": "EPpeesRbnZSpe6nJaWSQNyhqrwyjGJPh4GPrzBvkpump",
    "coinId": "slurp-2",
    "since": "2026-12-22"
@@ -34449,6 +34579,12 @@
    "identity": "EahUihCyvsJVg8wWafXc5ytxaReFXms514wKvmBQcLAw",
    "coinId": "claw-mode",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "EaxDJbZ6L7FdgQMnHRwqTrasJXQRfuHY5oDtNG1vpump",
+   "coinId": "whale-testicle-fart",
+   "since": "2026-12-29"
   },
   {
    "platform": "solana",
@@ -35103,6 +35239,12 @@
    "identity": "G9b9Lt78x5JXhFLeDY4ZAfMkWWugnbsfKBR2qipJWXaT",
    "coinId": "gooby",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "GAYCVRGZH2tHms1c5sCprE2JEbuz8tJ9ZxCNUX1cKwWR",
+   "coinId": "official-usa-token",
+   "since": "2026-12-29"
   },
   {
    "platform": "solana",
@@ -36312,6 +36454,12 @@
   },
   {
    "platform": "solana",
+   "identity": "mMKSMNrRT764ZWNgfZyFXxHe5WuTa6ee3peD7sbRiZz",
+   "coinId": "rizz-3",
+   "since": "2026-12-29"
+  },
+  {
+   "platform": "solana",
    "identity": "mecySk7eSawDNfAXvW3CquhLyxyKaXExFXgUUbEZE1T",
    "coinId": "mecca",
    "since": "2026-12-22"
@@ -37455,6 +37603,12 @@
    "identity": "AP4Cb5xLYGH6ZigHreCZHoXpQTWDkPsG2BHqfDUx6taJ",
    "coinId": "rome-stablecoin",
    "since": "2026-12-23"
+  },
+  {
+   "platform": "waves",
+   "identity": "Atqv59EYzjFGuitKVnMRk6H8FukjoV3ktPorbEys25on",
+   "coinId": "waves-exchange",
+   "since": "2026-12-29"
   },
   {
    "platform": "wax",

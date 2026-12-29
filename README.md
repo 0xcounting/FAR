@@ -42,16 +42,16 @@ one file (`/far.json.gz`) if you would rather hold it locally.
 <!-- BUILD-STATS:START -->
 | | |
 |---|---|
-| CoinGecko coins | 23,523 |
-| — resolvable to at least one CAIP-19 | 22,543 (95.8%) |
-| CAIP-19 identities | 40,702 across 295 chains |
+| CoinGecko coins | 23,553 |
+| — resolvable to at least one CAIP-19 | 22,573 (95.8%) |
+| CAIP-19 identities | 40,760 across 295 chains |
 | Native units of account | 41 chain identities |
 | CoinGecko platforms mapped to CAIP-2 | 307 |
 | — still unmapped | 10 |
 | Chains named by CAIP-2 independent of a CoinGecko platform | 223 |
 | ICS-20 vouchers verified by recomputing their hash | 7,938 |
 | — placed on a CoinGecko coin / already listed / origin asset has no CoinGecko id | 4,584 / 128 / 3,226 |
-| Published files | 108,313 |
+| Published files | 108,464 |
 <!-- BUILD-STATS:END -->
 
 ## Read this before you trust a chain
