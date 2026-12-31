@@ -416,6 +416,11 @@
    "symbol": "aircoin",
    "delistedSince": "2026-12-22"
   },
+  "airight": {
+   "name": "aiRight",
+   "symbol": "airi",
+   "delistedSince": "2026-12-31"
+  },
   "aiscii": {
    "name": "AISCII",
    "symbol": "aiscii",
@@ -1431,6 +1436,11 @@
    "symbol": "bta",
    "delistedSince": "2026-12-22"
   },
+  "bazed-games": {
+   "name": "Bazed Games",
+   "symbol": "bazed",
+   "delistedSince": "2026-12-31"
+  },
   "bbachain": {
    "name": "BBAChain",
    "symbol": "bba",
@@ -1931,6 +1941,11 @@
    "symbol": "blood",
    "delistedSince": "2026-12-22"
   },
+  "bloxen": {
+   "name": "Bloxen",
+   "symbol": "blx",
+   "delistedSince": "2026-12-31"
+  },
   "blubi": {
    "name": "Blubi",
    "symbol": "blubi",
@@ -1960,6 +1975,11 @@
    "name": "Blueprint",
    "symbol": "bp",
    "delistedSince": "2026-12-22"
+  },
+  "blunny": {
+   "name": "Blunny",
+   "symbol": "blunny",
+   "delistedSince": "2026-12-31"
   },
   "bluwhale-points-token": {
    "name": "Bluwhale Points Token",
@@ -2370,6 +2390,11 @@
    "name": "Bulla",
    "symbol": "bulla",
    "delistedSince": "2026-12-22"
+  },
+  "bulldozer": {
+   "name": "BULLDOZER",
+   "symbol": "dozer",
+   "delistedSince": "2026-12-31"
   },
   "bumshaft": {
    "name": "Bumshaft",
@@ -3091,6 +3116,11 @@
    "symbol": "cpu",
    "delistedSince": "2026-12-24"
   },
+  "computeos": {
+   "name": "ComputeOS",
+   "symbol": "comos",
+   "delistedSince": "2026-12-31"
+  },
   "conbook": {
    "name": "Conbook",
    "symbol": "conbook",
@@ -3726,6 +3756,11 @@
    "symbol": "desk",
    "delistedSince": "2026-12-22"
   },
+  "dessistant": {
+   "name": "Dessistant by Virtuals",
+   "symbol": "dess",
+   "delistedSince": "2026-12-31"
+  },
   "deus-2": {
    "name": "DEUS",
    "symbol": "deus",
@@ -3840,6 +3875,11 @@
    "name": "Dinero",
    "symbol": "dinero",
    "delistedSince": "2026-12-24"
+  },
+  "dinolfg": {
+   "name": "DinoLFG",
+   "symbol": "dino",
+   "delistedSince": "2026-12-31"
   },
   "disbelief": {
    "name": "Disbelief",
@@ -5921,6 +5961,11 @@
    "symbol": "hermes",
    "delistedSince": "2026-12-22"
   },
+  "hexar-ai": {
+   "name": "HEXAR AI",
+   "symbol": "hexar",
+   "delistedSince": "2026-12-31"
+  },
   "hifi-finance": {
    "name": "Hifi Finance",
    "symbol": "hifi",
@@ -6396,6 +6441,11 @@
    "symbol": "int",
    "delistedSince": "2026-12-22"
   },
+  "internet2-fund": {
+   "name": "Internet2 Fund",
+   "symbol": "betanet",
+   "delistedSince": "2026-12-31"
+  },
   "internosaur": {
    "name": "Internosaur",
    "symbol": "$intern",
@@ -6800,6 +6850,11 @@
    "name": "KENESIS",
    "symbol": "ken",
    "delistedSince": "2026-12-22"
+  },
+  "kenshi-2": {
+   "name": "Kenshi",
+   "symbol": "kns",
+   "delistedSince": "2026-12-31"
   },
   "kermit-cc0e2d66-4b46-4eaf-9f4e-5caa883d1c09": {
    "name": "Kermit",
@@ -7426,6 +7481,11 @@
    "symbol": "up",
    "delistedSince": "2026-12-24"
   },
+  "looks-good": {
+   "name": "looks good",
+   "symbol": "sendit",
+   "delistedSince": "2026-12-31"
+  },
   "looks-good-2": {
    "name": "Looks Good",
    "symbol": "sendit",
@@ -7801,6 +7861,11 @@
    "symbol": "mape",
    "delistedSince": "2026-12-22"
   },
+  "medical-intelligence": {
+   "name": "Medical Intelligence",
+   "symbol": "medi",
+   "delistedSince": "2026-12-31"
+  },
   "medicalveda": {
    "name": "MedicalVeda",
    "symbol": "mveda",
@@ -8051,6 +8116,11 @@
    "symbol": "milady",
    "delistedSince": "2026-12-22"
   },
+  "milestone-millions-2": {
+   "name": "Milestone Millions",
+   "symbol": "msmil",
+   "delistedSince": "2026-12-31"
+  },
   "milkyway-2": {
    "name": "MilkyWay",
    "symbol": "milk",
@@ -8135,6 +8205,11 @@
    "name": "Miss AI",
    "symbol": "msai",
    "delistedSince": "2026-12-22"
+  },
+  "miss-kaka": {
+   "name": "Miss Kaka",
+   "symbol": "kaka",
+   "delistedSince": "2026-12-31"
   },
   "misser": {
    "name": "Misser",
@@ -8260,6 +8335,11 @@
    "name": "MOMOJI",
    "symbol": "emoji",
    "delistedSince": "2026-12-22"
+  },
+  "mona-2": {
+   "name": "MONA",
+   "symbol": "mona",
+   "delistedSince": "2026-12-31"
   },
   "mondo": {
    "name": "mondo",
@@ -9130,6 +9210,11 @@
    "name": "Nuwa World by Virtuals",
    "symbol": "nuwa",
    "delistedSince": "2026-12-22"
+  },
+  "nzos": {
+   "name": "NZOS",
+   "symbol": "nzos",
+   "delistedSince": "2026-12-31"
   },
   "och": {
    "name": "Orchai",
@@ -11011,6 +11096,11 @@
    "symbol": "ehhh",
    "delistedSince": "2026-12-30"
   },
+  "runnit": {
+   "name": "Runnit",
+   "symbol": "runnit",
+   "delistedSince": "2026-12-31"
+  },
   "runwise": {
    "name": "Runwise",
    "symbol": "runwise",
@@ -11260,6 +11350,11 @@
    "name": "SelfKey",
    "symbol": "key",
    "delistedSince": "2026-12-22"
+  },
+  "send-it": {
+   "name": "Send It",
+   "symbol": "sendit",
+   "delistedSince": "2026-12-31"
   },
   "sentient-ai": {
    "name": "SETAI Agents",
@@ -11810,6 +11905,11 @@
    "name": "Solice",
    "symbol": "slc",
    "delistedSince": "2026-12-23"
+  },
+  "solmon": {
+   "name": "Solmon",
+   "symbol": "solmon",
+   "delistedSince": "2026-12-31"
   },
   "solsnap": {
    "name": "Blob Network",
@@ -12736,6 +12836,11 @@
    "symbol": "four",
    "delistedSince": "2026-12-22"
   },
+  "the-america-only-token": {
+   "name": "The America Only Token",
+   "symbol": "taot",
+   "delistedSince": "2026-12-31"
+  },
   "the-antyshifty": {
    "name": "The AntiShifty",
    "symbol": "$anty",
@@ -12990,6 +13095,11 @@
    "name": "Threat Research & History Trail",
    "symbol": "thrt",
    "delistedSince": "2026-12-22"
+  },
+  "threatslayerai-by-virtuals": {
+   "name": "ThreatSlayerAI by Virtuals",
+   "symbol": "slayer",
+   "delistedSince": "2026-12-31"
   },
   "three": {
    "name": "THREE",
@@ -13260,6 +13370,11 @@
    "name": "TRANSLATE",
    "symbol": "translate",
    "delistedSince": "2026-12-22"
+  },
+  "trava-finance": {
+   "name": "Trava Finance",
+   "symbol": "trava",
+   "delistedSince": "2026-12-31"
   },
   "trax": {
    "name": "TRAX",
@@ -13566,6 +13681,11 @@
    "symbol": "uft",
    "delistedSince": "2026-12-22"
   },
+  "unlockprotocoltoken": {
+   "name": "UnlockProtocolToken",
+   "symbol": "up",
+   "delistedSince": "2026-12-31"
+  },
   "uno-re": {
    "name": "Lunos",
    "symbol": "uno",
@@ -13695,6 +13815,11 @@
    "name": "USMeme",
    "symbol": "usm",
    "delistedSince": "2026-12-22"
+  },
+  "ustbl-tokenized-u-s-treasury-bill": {
+   "name": "USTBL",
+   "symbol": "ustbl",
+   "delistedSince": "2026-12-31"
   },
   "ustream-coin": {
    "name": "Ustream Coin",
@@ -14326,6 +14451,11 @@
    "symbol": "wing",
    "delistedSince": "2026-12-22"
   },
+  "winston": {
+   "name": "Winston",
+   "symbol": "winston",
+   "delistedSince": "2026-12-31"
+  },
   "winston-spider-monkey": {
    "name": "winston spider monkey",
    "symbol": "winston",
@@ -14646,6 +14776,11 @@
    "symbol": "wip",
    "delistedSince": "2026-12-22"
   },
+  "wrapped-libertas-omnibus": {
+   "name": "Wrapped LIBERTAS OMNIBUS",
+   "symbol": "libertas",
+   "delistedSince": "2026-12-31"
+  },
   "wrapped-lyx-sigmaswap": {
    "name": "Wrapped LYX (SigmaSwap)",
    "symbol": "wlyx",
@@ -14760,6 +14895,11 @@
    "name": "Wrapped ZIL",
    "symbol": "wzil",
    "delistedSince": "2026-12-22"
+  },
+  "wrappedm-by-m0": {
+   "name": "WrappedM by M0",
+   "symbol": "wm",
+   "delistedSince": "2026-12-31"
   },
   "wuai": {
    "name": "WuAI",
@@ -15250,6 +15390,11 @@
    "name": "Zeuz",
    "symbol": "zeuz",
    "delistedSince": "2026-12-25"
+  },
+  "zk402": {
+   "name": "zk402",
+   "symbol": "zk402",
+   "delistedSince": "2026-12-31"
   },
   "zkcrypt-ai": {
    "name": "ZKCrypt AI",
@@ -16461,6 +16606,12 @@
   },
   {
    "platform": "arbitrum-one",
+   "identity": "0x437cc33344a0b27a429f795ff6b469c72698b291",
+   "coinId": "wrappedm-by-m0",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "arbitrum-one",
    "identity": "0x45940000009600102a1c002f0097c4a500fa00ab",
    "coinId": "hermes-protocol",
    "since": "2026-12-22"
@@ -16848,6 +16999,12 @@
    "identity": "0xf0dfad1817b5ba73726b02ab34dd4b4b00bcd392",
    "coinId": "minato",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "arbitrum-one",
+   "identity": "0xf1264873436a0771e440e2b28072fafcc5eebd01",
+   "coinId": "kenshi-2",
+   "since": "2026-12-31"
   },
   {
    "platform": "arbitrum-one",
@@ -18267,6 +18424,12 @@
   },
   {
    "platform": "base",
+   "identity": "0x6379219890843c0b9e3160044de072ced66baab2",
+   "coinId": "threatslayerai-by-virtuals",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "base",
    "identity": "0x638a57267633b8bd9756de2e3a1e2de658b52b07",
    "coinId": "reply",
    "since": "2026-12-22"
@@ -18435,6 +18598,12 @@
   },
   {
    "platform": "base",
+   "identity": "0x7546e0d4d947a15f914e33de6616ffed826f45ef",
+   "coinId": "blunny",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "base",
    "identity": "0x75570e1189ffc1d63b3417cdf0889f87cd3e9bd1",
    "coinId": "based-bunny",
    "since": "2026-12-22"
@@ -18516,6 +18685,12 @@
    "identity": "0x7f2c169e3243da4e03acd95a45fbaa96aaeb2803",
    "coinId": "cv3",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0x7f2f00e54dcaa8b248bdfd75da2ae859d4d8ff3e",
+   "coinId": "the-america-only-token",
+   "since": "2026-12-31"
   },
   {
    "platform": "base",
@@ -18642,6 +18817,12 @@
    "identity": "0x8c1851488f2daceae46d815dd204d5f6d946666a",
    "coinId": "besa-gaming-company",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0x8cbc577247938a6a4e0891861e81f7c81f6b9490",
+   "coinId": "hexar-ai",
+   "since": "2026-12-31"
   },
   {
    "platform": "base",
@@ -19014,6 +19195,12 @@
    "identity": "0xabc5915cad6b54f48b2a8cd516055f378861c237",
    "coinId": "masterdex",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0xac27fa800955849d6d17cc8952ba9dd6eaa66187",
+   "coinId": "unlockprotocoltoken",
+   "since": "2026-12-31"
   },
   {
    "platform": "base",
@@ -19452,6 +19639,12 @@
    "identity": "0xd8db4c337d09da8d7ceb7d87adfe224d17785ba3",
    "coinId": "clash-of-perps",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0xd901b38bdd0cd7a8800575cd505d65428a48ba38",
+   "coinId": "dessistant",
+   "since": "2026-12-31"
   },
   {
    "platform": "base",
@@ -19898,6 +20091,12 @@
    "since": "2026-12-22"
   },
   {
+   "platform": "besc-hyperchain",
+   "identity": "0x32c66fcb34229dad04651b8253cc8badbf0d803d",
+   "coinId": "milestone-millions-2",
+   "since": "2026-12-31"
+  },
+  {
    "platform": "binance-smart-chain",
    "identity": "0x0000028a2eb8346cd5c0267856ab7594b7a55308",
    "coinId": "zetachain",
@@ -19926,6 +20125,12 @@
    "identity": "0x023fae553a61e6749d03e460848b33beddcc4444",
    "coinId": "golden-dog",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "binance-smart-chain",
+   "identity": "0x0391be54e72f7e001f6bbc331777710b4f2999ef",
+   "coinId": "trava-finance",
+   "since": "2026-12-31"
   },
   {
    "platform": "binance-smart-chain",
@@ -20355,6 +20560,12 @@
   },
   {
    "platform": "binance-smart-chain",
+   "identity": "0x32c66fcb34229dad04651b8253cc8badbf0d803d",
+   "coinId": "milestone-millions-2",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "binance-smart-chain",
    "identity": "0x332e78c687c3fcd91494c6b13f0fc685b2a57434",
    "coinId": "visiongame",
    "since": "2026-12-25"
@@ -20634,6 +20845,12 @@
    "identity": "0x4ee281947c63d97128a02c1bf7983c06ecebb1bd",
    "coinId": "ironclad-security",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "binance-smart-chain",
+   "identity": "0x4f0a3bb884ac105d5e9f5ece437b05fc9a374444",
+   "coinId": "send-it",
+   "since": "2026-12-31"
   },
   {
    "platform": "binance-smart-chain",
@@ -21210,6 +21427,12 @@
    "identity": "0x7dc31152f557f0a21897cab58b0d2d213a6d4444",
    "coinId": "stake-flow",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "binance-smart-chain",
+   "identity": "0x7e2a35c746f2f7c240b664f1da4dd100141ae71f",
+   "coinId": "airight",
+   "since": "2026-12-31"
   },
   {
    "platform": "binance-smart-chain",
@@ -21948,6 +22171,12 @@
    "identity": "0xcab6311f95faf6b5db4fd306092b6bcd9807e8f0",
    "coinId": "fourxbt",
    "since": "2026-12-28"
+  },
+  {
+   "platform": "binance-smart-chain",
+   "identity": "0xcad5a334dc54143d122d1e753bad5050181270c8",
+   "coinId": "miss-kaka",
+   "since": "2026-12-31"
   },
   {
    "platform": "binance-smart-chain",
@@ -23625,6 +23854,12 @@
   },
   {
    "platform": "ethereum",
+   "identity": "0x186d0ba3dfc3386c464eecd96a61fbb1e2da00bf",
+   "coinId": "trava-finance",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "ethereum",
    "identity": "0x18cc2ba8995c6307e355726244adb023cf00522f",
    "coinId": "monke",
    "since": "2026-12-22"
@@ -24129,6 +24364,12 @@
   },
   {
    "platform": "ethereum",
+   "identity": "0x3ee4b152824b657644c7a9b50694787e80eb8f4a",
+   "coinId": "bazed-games",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "ethereum",
    "identity": "0x3f817b28da4940f018c6b5c0a11c555ebb1264f9",
    "coinId": "3a-lending-protocol",
    "since": "2026-12-22"
@@ -24168,6 +24409,12 @@
    "identity": "0x42c83a91b3a79de5488cd9280a4df564e13a79ee",
    "coinId": "mirai-2",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ethereum",
+   "identity": "0x437cc33344a0b27a429f795ff6b469c72698b291",
+   "coinId": "wrappedm-by-m0",
+   "since": "2026-12-31"
   },
   {
    "platform": "ethereum",
@@ -24252,6 +24499,12 @@
    "identity": "0x4946fcea7c692606e8908002e55a582af44ac121",
    "coinId": "foam-protocol",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ethereum",
+   "identity": "0x49642110b712c1fd7261bc074105e9e44676c68f",
+   "coinId": "dinolfg",
+   "since": "2026-12-31"
   },
   {
    "platform": "ethereum",
@@ -26931,6 +27184,12 @@
   },
   {
    "platform": "ethereum",
+   "identity": "0xf1264873436a0771e440e2b28072fafcc5eebd01",
+   "coinId": "kenshi-2",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "ethereum",
    "identity": "0xf1ca9cb74685755965c7458528a36934df52a3ef",
    "coinId": "avinoc",
    "since": "2026-12-22"
@@ -27198,6 +27457,12 @@
    "identity": "0x2f733095b80a04b38b0d10cc884524a3d09b836a",
    "coinId": "wormhole-bridged-usdc-fantom",
    "since": "2026-12-30"
+  },
+  {
+   "platform": "fantom",
+   "identity": "0x477a9d5df9beda06f6b021136a2efe7be242fcc9",
+   "coinId": "trava-finance",
+   "since": "2026-12-31"
   },
   {
    "platform": "fantom",
@@ -28845,6 +29110,12 @@
   },
   {
    "platform": "oraichain",
+   "identity": "orai10ldgzued6zjp0mkqwsv2mux3ml50l97c74x8sg",
+   "coinId": "airight",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "oraichain",
    "identity": "orai1hn8w33cqvysun2aujk5sv33tku4pgcxhhnsxmvnkfvdxagcx0p8qa4l98q",
    "coinId": "oraidex",
    "since": "2026-12-22"
@@ -28872,6 +29143,12 @@
    "identity": "54d5fe82f5d284363fec6ae6137d0e5263e237caf15211078252c0d95af8943ai0",
    "coinId": "pepebrc",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ordinals",
+   "identity": "79b6b75e951a9c723e215cc0492f08ad6d7b95fcef1826265e8e9ea1e58cc69c",
+   "coinId": "ustbl-tokenized-u-s-treasury-bill",
+   "since": "2026-12-31"
   },
   {
    "platform": "ordinals",
@@ -29034,6 +29311,12 @@
    "identity": "0xe0126f0c4451b2b917064a93040fd4770d6774b5",
    "coinId": "wrapped-aave-plasma-usdt0",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "plume-network",
+   "identity": "0x437cc33344a0b27a429f795ff6b469c72698b291",
+   "coinId": "wrappedm-by-m0",
+   "since": "2026-12-31"
   },
   {
    "platform": "plume-network",
@@ -29972,6 +30255,12 @@
    "since": "2026-12-22"
   },
   {
+   "platform": "pulsechain",
+   "identity": "0xfd3a511cb1c435d6a6e471392902bf4a83773d9c",
+   "coinId": "dinolfg",
+   "since": "2026-12-31"
+  },
+  {
    "platform": "q-mainnet",
    "identity": "0x513f99dee650f529d7c65bb5679f092b64003520",
    "coinId": "vnx-euro",
@@ -30855,6 +31144,12 @@
   },
   {
    "platform": "solana",
+   "identity": "33eWALS9GkzSMS3EsKSdYCsrUiMdQDgX2QzGx4vA9wE8",
+   "coinId": "dinolfg",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "37z6oAVtDday82EZHLUztKBBpMtM26VbXqzXHEMZpump",
    "coinId": "mchibi",
    "since": "2026-12-22"
@@ -30954,6 +31249,12 @@
    "identity": "3LZq8TKNtX2kT8X1H2A4AHcvhUjQ5JTxYWTTc5JBpump",
    "coinId": "just-buy-1-of-this-coin",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "3REkm7R5HxCjAnNSMR8ktuv8Ghub71RxZzfWfWheBAGS",
+   "coinId": "internet2-fund",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -31815,6 +32116,12 @@
   },
   {
    "platform": "solana",
+   "identity": "5mjbjHRb327yvcWUc5WPywhCbYi32pqUqxPUCtpipBLV",
+   "coinId": "runnit",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "5q9bwAWb25x8m57mwp76UoMazYgs7MYRGDPprJfDawgr",
    "coinId": "opensouls",
    "since": "2026-12-22"
@@ -32004,6 +32311,12 @@
    "identity": "6NhHMW7cXLJAhxXGfP3FAuvEdbrwguZY2tcPJfCPpump",
    "coinId": "the-future-is-autonomous",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "6QBku8sX6YrAMtg35YQJM1nTGK7v5VbUoGSUgDPxpump",
+   "coinId": "bloxen",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -32277,6 +32590,12 @@
   },
   {
    "platform": "solana",
+   "identity": "766whddpsQHS8wy7viUfmuGPrMri1kgGMFwfZMdepump",
+   "coinId": "mona-2",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "76SYfdi8jT84GqxuTqu7FuyA4GQbrto1pLDGQKsy8K12",
    "coinId": "bouncebit",
    "since": "2026-10-08"
@@ -32517,6 +32836,12 @@
   },
   {
    "platform": "solana",
+   "identity": "7okSdfc6YKv8ouWaWdPEyHJcNBuJZw4QwPzrah8NNi8h",
+   "coinId": "solmon",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "7qBKePC5SqZKDRNsbNhqD6Y6S8JW2CM3KoRv3ztDpump",
    "coinId": "screaming-hyrax",
    "since": "2026-12-22"
@@ -32526,6 +32851,12 @@
    "identity": "7rhhtc2DTTAsPr9P3ZRqUjYZESRj2B29L6qrEXG4VLkh",
    "coinId": "solareum-3",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "7tQh4cnMcwnhxLzrURBsFMnkeWaXVXRTZQtyNy37pump",
+   "coinId": "winston",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -32646,6 +32977,12 @@
    "identity": "8GrhA85mcgnaMjyXZ8Hdicayu7byXxbKyEd5UjLnpump",
    "coinId": "ser-alpha",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "8H2WoidBArpZGK81KMrTGNqnE8gT2CxdvwUETvUm1Ha3",
+   "coinId": "medical-intelligence",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -32877,6 +33214,12 @@
   },
   {
    "platform": "solana",
+   "identity": "8qieHd2Ev6yn3qD2DQENXiNDuYRJ2wHFghNgpsnYpump",
+   "coinId": "zk402",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "8r5ZuzAt5c8VAHVSMpgUJNzpp88wHLnJCsLTLMdsf27Z",
    "coinId": "tweetdm",
    "since": "2026-12-22"
@@ -32970,6 +33313,12 @@
    "identity": "8zrgK9eADL7fc5GSn8seJ4n9E22bn5a4o5JiAptVpump",
    "coinId": "the-spellcaster",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "8ztixkSGb1sdq4cBAA44NRAdkUZBuRz9snquq72Gpump",
+   "coinId": "looks-good",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -34857,6 +35206,12 @@
   },
   {
    "platform": "solana",
+   "identity": "ESZLbp5qm8SPfiqAR2sDXrZNjo5hKZoD7FAFTmfCpump",
+   "coinId": "bulldozer",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "ET8kG3dbefg7uwqY4d4GGhkwvNmBdvBqf5UcvVERpump",
    "coinId": "solana-football-club",
    "since": "2026-12-22"
@@ -35751,6 +36106,12 @@
   },
   {
    "platform": "solana",
+   "identity": "Gn2SDa53t9zegwdKX71ywUVZbjJZDXnBBkGP3T2Apump",
+   "coinId": "computeos",
+   "since": "2026-12-31"
+  },
+  {
+   "platform": "solana",
    "identity": "GnaXkbmMV1zGK6bRCQnM9Jd6Jv2Hjw5b2PFVBaKEE5At",
    "coinId": "xian",
    "since": "2026-12-22"
@@ -35874,6 +36235,12 @@
    "identity": "H1pRLTGu9Q3Kv6ziV9DCvTxNQA2vAVocYuGb41wZ1FBk",
    "coinId": "believepad",
    "since": "2026-12-26"
+  },
+  {
+   "platform": "solana",
+   "identity": "H3cHwjGfcAgm17Q4w68od2za4epqpH7gv9rkbAA4pump",
+   "coinId": "nzos",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -36804,6 +37171,12 @@
    "identity": "mysticrSzUfD2pz4RayXF5oEHGfNNAFsSY3z5hTQZSN",
    "coinId": "mysticdao",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "mzeroXDoBpRVhnEXBra27qzAMdxgpWVY3DzQW7xMVJp",
+   "coinId": "wrappedm-by-m0",
+   "since": "2026-12-31"
   },
   {
    "platform": "solana",
@@ -38394,6 +38767,12 @@
    "identity": "0xb0c2bdc425fd01c33d8514f8be016070212bdc6a",
    "coinId": "long-mao",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "zksync",
+   "identity": "0xc6dac3a53d5d6de9d1d05aa6e28b8e9e41722601",
+   "coinId": "wrapped-libertas-omnibus",
+   "since": "2026-12-31"
   },
   {
    "platform": "zksync",
