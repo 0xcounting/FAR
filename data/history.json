@@ -616,6 +616,11 @@
    "symbol": "amply",
    "delistedSince": "2026-12-22"
   },
+  "amuricah": {
+   "name": "amuricah",
+   "symbol": "amuricah",
+   "delistedSince": "2027-01-01"
+  },
   "anchored-coins-eur": {
    "name": "Anchored Coins AEUR",
    "symbol": "aeur",
@@ -2401,6 +2406,11 @@
    "symbol": "bumshaft",
    "delistedSince": "2026-12-23"
   },
+  "bunana": {
+   "name": "Bunana",
+   "symbol": "bunana",
+   "delistedSince": "2027-01-01"
+  },
   "burt": {
    "name": "Burt",
    "symbol": "burt",
@@ -3706,6 +3716,11 @@
    "symbol": "degen",
    "delistedSince": "2026-12-23"
   },
+  "degenos": {
+   "name": "degenOS",
+   "symbol": "degenos",
+   "delistedSince": "2027-01-01"
+  },
   "dego-finance": {
    "name": "Dego Finance",
    "symbol": "dego",
@@ -3770,6 +3785,11 @@
    "name": "DEV AI",
    "symbol": "devai",
    "delistedSince": "2026-12-22"
+  },
+  "devious-mf": {
+   "name": "Devious MF",
+   "symbol": "devious",
+   "delistedSince": "2027-01-01"
   },
   "devoid": {
    "name": "DeVoid",
@@ -4200,6 +4220,11 @@
    "name": "Dregen",
    "symbol": "dregen",
    "delistedSince": "2026-12-22"
+  },
+  "drins": {
+   "name": "DRINS",
+   "symbol": "drins",
+   "delistedSince": "2027-01-01"
   },
   "drop-staked-atom": {
    "name": "Drop Staked ATOM",
@@ -4806,6 +4831,11 @@
    "symbol": "fcp",
    "delistedSince": "2026-12-22"
   },
+  "finance": {
+   "name": "FINANCE",
+   "symbol": "finance",
+   "delistedSince": "2027-01-01"
+  },
   "finance-wizard": {
    "name": "Finance Wizard",
    "symbol": "wizard",
@@ -5206,6 +5236,11 @@
    "symbol": "music",
    "delistedSince": "2026-12-22"
   },
+  "galaconnect-bridged-jto-galachain": {
+   "name": "GalaConnect Bridged JTO (GalaChain)",
+   "symbol": "gjto",
+   "delistedSince": "2027-01-01"
+  },
   "galaconnect-bridged-solana-usdt-galachain": {
    "name": "GalaConnect Bridged Solana USDT (GalaChain)",
    "symbol": "gsusdt",
@@ -5255,6 +5290,11 @@
    "name": "Ganymede",
    "symbol": "gany",
    "delistedSince": "2026-12-22"
+  },
+  "garlicoin": {
+   "name": "Garlicoin",
+   "symbol": "grlc",
+   "delistedSince": "2027-01-01"
   },
   "garudax": {
    "name": "GarudaX",
@@ -5395,6 +5435,11 @@
    "name": "GIGABRAIN",
    "symbol": "giga🧠",
    "delistedSince": "2026-12-22"
+  },
+  "gigagirl": {
+   "name": "GIGAGIRL",
+   "symbol": "gigi",
+   "delistedSince": "2027-01-01"
   },
   "gimo-staked-0g": {
    "name": "Gimo Staked 0G",
@@ -6096,6 +6141,11 @@
    "symbol": "horse",
    "delistedSince": "2026-12-23"
   },
+  "hotdog": {
+   "name": "Hotdog",
+   "symbol": "hotdog",
+   "delistedSince": "2027-01-01"
+  },
   "hottie-froggie": {
    "name": "Hottie Froggie",
    "symbol": "hottie",
@@ -6245,6 +6295,11 @@
    "name": "iAero Protocol LIQ",
    "symbol": "liq",
    "delistedSince": "2026-12-22"
+  },
+  "ibc-bridged-usdt": {
+   "name": "IBC Bridged USDT (Sei)",
+   "symbol": "kavausdt",
+   "delistedSince": "2027-01-01"
   },
   "icecreamswap-wcore": {
    "name": "IceCreamSwap WCORE",
@@ -7176,6 +7231,11 @@
    "symbol": "launchr",
    "delistedSince": "2026-12-22"
   },
+  "launchtokenbot": {
+   "name": "LaunchTokenBot",
+   "symbol": "capo",
+   "delistedSince": "2027-01-01"
+  },
   "layer2dao": {
    "name": "Layer2DAO",
    "symbol": "l2dao",
@@ -7610,6 +7670,11 @@
    "name": "Maek Amuraca Graet Agun",
    "symbol": "maga",
    "delistedSince": "2026-12-22"
+  },
+  "mafia-ai-by-virtuals": {
+   "name": "MAFIA AI by Virtuals",
+   "symbol": "mafia",
+   "delistedSince": "2027-01-01"
   },
   "maga-bitcoin": {
    "name": "MAGA Bitcoin",
@@ -8945,6 +9010,11 @@
    "name": "Neuron",
    "symbol": "nrn",
    "delistedSince": "2026-12-22"
+  },
+  "neuron-icp": {
+   "name": "neuron ICP",
+   "symbol": "nicp",
+   "delistedSince": "2027-01-01"
   },
   "neurvona": {
    "name": "Neurvona",
@@ -10566,6 +10636,11 @@
    "symbol": "qx",
    "delistedSince": "2026-10-08"
   },
+  "qubetics": {
+   "name": "Qubetics",
+   "symbol": "tics",
+   "delistedSince": "2027-01-01"
+  },
   "queen-pooie": {
    "name": "QUEEN POOIE",
    "symbol": "queen2",
@@ -10770,6 +10845,11 @@
    "name": "REI AI by Virtuals",
    "symbol": "rei",
    "delistedSince": "2026-12-22"
+  },
+  "rekt-burgundy-by-virtuals": {
+   "name": "Rekt Burgundy by Virtuals",
+   "symbol": "mxnbc",
+   "delistedSince": "2027-01-01"
   },
   "reloop-social": {
    "name": "reloop.social",
@@ -11146,6 +11226,11 @@
    "symbol": "ijrx",
    "delistedSince": "2026-12-22"
   },
+  "s3nse-ai": {
+   "name": "S3NSE AI",
+   "symbol": "s3nse",
+   "delistedSince": "2027-01-01"
+  },
   "saakuru-labs": {
    "name": "Saakuru",
    "symbol": "skr",
@@ -11245,6 +11330,11 @@
    "name": "SatoshAI",
    "symbol": "sai",
    "delistedSince": "2026-12-25"
+  },
+  "satoshi-surge": {
+   "name": "SATOSHI SURGE",
+   "symbol": "satoshi",
+   "delistedSince": "2027-01-01"
   },
   "satoshitcoin": {
    "name": "SatoshitCoin",
@@ -11786,6 +11876,11 @@
    "symbol": "sng",
    "delistedSince": "2026-12-22"
   },
+  "sniper-search": {
+   "name": "Sniper Search",
+   "symbol": "ss",
+   "delistedSince": "2027-01-01"
+  },
   "snor": {
    "name": "SNOR",
    "symbol": "snor",
@@ -12151,6 +12246,11 @@
    "symbol": "shr0",
    "delistedSince": "2026-12-22"
   },
+  "ssui": {
+   "name": "sSUI",
+   "symbol": "ssui",
+   "delistedSince": "2027-01-01"
+  },
   "stable-coin-4": {
    "name": "Stable Coin",
    "symbol": "stable",
@@ -12285,6 +12385,11 @@
    "name": "Step App",
    "symbol": "fitfi",
    "delistedSince": "2026-10-08"
+  },
+  "steve": {
+   "name": "STEVE",
+   "symbol": "$steve",
+   "delistedSince": "2027-01-01"
   },
   "stfx": {
    "name": "STFX",
@@ -12546,6 +12651,11 @@
    "symbol": "$swing",
    "delistedSince": "2026-12-22"
   },
+  "swingby": {
+   "name": "Swingby",
+   "symbol": "swingby",
+   "delistedSince": "2027-01-01"
+  },
   "switchboard": {
    "name": "Switchboard",
    "symbol": "swtch",
@@ -12756,6 +12866,11 @@
    "symbol": "tswap",
    "delistedSince": "2026-12-22"
   },
+  "teligent": {
+   "name": "TeliGent",
+   "symbol": "teli",
+   "delistedSince": "2027-01-01"
+  },
   "tem-market": {
    "name": "TEM MARKET",
    "symbol": "tem",
@@ -12765,6 +12880,11 @@
    "name": "TEMCO",
    "symbol": "temco",
    "delistedSince": "2026-12-22"
+  },
+  "tenbin-gold": {
+   "name": "Tenbin Gold",
+   "symbol": "tgld",
+   "delistedSince": "2027-01-01"
   },
   "tensorplex-staked-tao": {
    "name": "Tensorplex Staked TAO",
@@ -12795,6 +12915,11 @@
    "name": "test token please ignore",
    "symbol": "test",
    "delistedSince": "2026-12-22"
+  },
+  "tethecat-bridged-usdt": {
+   "name": "TetheCat Bridged USDT",
+   "symbol": "usdt.c",
+   "delistedSince": "2027-01-01"
   },
   "tetra": {
    "name": "TETRA",
@@ -13275,6 +13400,11 @@
    "name": "Tokito",
    "symbol": "tokito",
    "delistedSince": "2026-12-22"
+  },
+  "toko": {
+   "name": "Tokoin",
+   "symbol": "toko",
+   "delistedSince": "2027-01-01"
   },
   "tokyo-games-token": {
    "name": "Tokyo Games Token",
@@ -14010,6 +14140,11 @@
    "name": "VICE",
    "symbol": "vice",
    "delistedSince": "2026-12-22"
+  },
+  "victorai-by-virtuals": {
+   "name": "Victorai by Virtuals",
+   "symbol": "vctrai",
+   "delistedSince": "2027-01-01"
   },
   "victorious": {
    "name": "Victorious",
@@ -14940,6 +15075,11 @@
    "name": "XALPHA.AI",
    "symbol": "xalpha",
    "delistedSince": "2026-12-22"
+  },
+  "xandeum": {
+   "name": "Xandeum",
+   "symbol": "xand",
+   "delistedSince": "2027-01-01"
   },
   "xavi-by-virtuals": {
    "name": "XAVI by Virtuals",
@@ -17398,6 +17538,12 @@
   },
   {
    "platform": "avalanche",
+   "identity": "0xac6e53f1e1ebafda8553c0add8c5b32bcb5890c4",
+   "coinId": "finance",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "avalanche",
    "identity": "0xb0a6e056b587d0a85640b39b1cb44086f7a26a1e",
    "coinId": "oddz",
    "since": "2026-12-22"
@@ -17665,6 +17811,12 @@
    "identity": "0x0fd122a924c4528a78a8141bddd38a0e5ba35fa5",
    "coinId": "creatordao",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0x1014fc96b37225e56f171a107bebef03800ff8f8",
+   "coinId": "degenos",
+   "since": "2027-01-01"
   },
   {
    "platform": "base",
@@ -17950,6 +18102,12 @@
   },
   {
    "platform": "base",
+   "identity": "0x2822656e2eec1c608a223752b4e0a651b50c4ba3",
+   "coinId": "teligent",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "base",
    "identity": "0x28e29ec91db66733a94ee8e3b86a6199117baf99",
    "coinId": "basedmilio",
    "since": "2026-12-22"
@@ -18169,6 +18327,12 @@
    "identity": "0x42c99e0afd53299d92289e46e34e6f7ec117ae3d",
    "coinId": "dregen",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0x436b0fe70c84402a531fd0989ceecf5caa80244c",
+   "coinId": "victorai-by-virtuals",
+   "since": "2027-01-01"
   },
   {
    "platform": "base",
@@ -18406,6 +18570,12 @@
   },
   {
    "platform": "base",
+   "identity": "0x61f47ec6d1d0ef9b095574d7b76cf0467d13fb07",
+   "coinId": "hotdog",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "base",
    "identity": "0x620e617adbd41608f858d4191282945e67724b07",
    "coinId": "coat-dog",
    "since": "2026-12-26"
@@ -18433,6 +18603,12 @@
    "identity": "0x638a57267633b8bd9756de2e3a1e2de658b52b07",
    "coinId": "reply",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0x63cb9a22cbc00bf9159429e9dede4b88c3dba8ce",
+   "coinId": "launchtokenbot",
+   "since": "2027-01-01"
   },
   {
    "platform": "base",
@@ -18757,6 +18933,12 @@
    "identity": "0x845f4fbf04d03958be38ff91e43dfb5d40dd8241",
    "coinId": "gochain",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0x84993768ba82ebc6101a5440ea41be41310ea12f",
+   "coinId": "rekt-burgundy-by-virtuals",
+   "since": "2027-01-01"
   },
   {
    "platform": "base",
@@ -19093,6 +19275,12 @@
    "identity": "0xa1ebb0922a7f43df50b34ad9bf2f602f88aab869",
    "coinId": "tickle",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "base",
+   "identity": "0xa2d4aec94ba0896d95ccc5451c9525b9ec0314de",
+   "coinId": "sniper-search",
+   "since": "2027-01-01"
   },
   {
    "platform": "base",
@@ -19480,6 +19668,12 @@
   },
   {
    "platform": "base",
+   "identity": "0xc33b0ba16875b94aaa55ae6c870cc01cd31501c2",
+   "coinId": "s3nse-ai",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "base",
    "identity": "0xc478ea5d6340ef8ef04088c3a649ddeac764b545",
    "coinId": "hyperbet-by-virtuals",
    "since": "2026-12-26"
@@ -19609,6 +19803,12 @@
    "identity": "0xd4f5fabd1763bbf52bd3b17cd445db6f9f836bd4",
    "coinId": "istarai-by-virtuals",
    "since": "2026-12-25"
+  },
+  {
+   "platform": "base",
+   "identity": "0xd53deb03d6de5f355c0b8de57b8f37179ff60b81",
+   "coinId": "mafia-ai-by-virtuals",
+   "since": "2027-01-01"
   },
   {
    "platform": "base",
@@ -20776,6 +20976,12 @@
   },
   {
    "platform": "binance-smart-chain",
+   "identity": "0x45f7967926e95fd161e56ed66b663c9114c5226f",
+   "coinId": "toko",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "binance-smart-chain",
    "identity": "0x46deb1af1e93a3e5e9a277dcc4818d9e0ade242d",
    "coinId": "skibidi-dop-dop",
    "since": "2026-12-22"
@@ -21274,6 +21480,12 @@
   },
   {
    "platform": "binance-smart-chain",
+   "identity": "0x71de20e0c4616e7fcbfdd3f875d568492cbe4739",
+   "coinId": "swingby",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "binance-smart-chain",
    "identity": "0x723000d0df87652387e737f5747ac9205bf9c213",
    "coinId": "nemesis-downfall",
    "since": "2026-12-22"
@@ -21283,6 +21495,12 @@
    "identity": "0x724a32dfff9769a0a0e1f0515c0012d1fb14c3bd",
    "coinId": "squad",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "binance-smart-chain",
+   "identity": "0x7283dfa2d8d7e277b148cc263b5d8ae02f1076d3",
+   "coinId": "garlicoin",
+   "since": "2027-01-01"
   },
   {
    "platform": "binance-smart-chain",
@@ -22713,6 +22931,12 @@
    "since": "2026-12-22"
   },
   {
+   "platform": "binancecoin",
+   "identity": "SWINGBY-888",
+   "coinId": "swingby",
+   "since": "2027-01-01"
+  },
+  {
    "platform": "bitlayer",
    "identity": "0x11b3808a5c0b612bc284ef7c2c6034c77a66be7b",
    "coinId": "bedrock-btc",
@@ -23794,6 +24018,12 @@
   },
   {
    "platform": "ethereum",
+   "identity": "0x0f6b862e05a9b528b0002261f9eb616e6c4452e9",
+   "coinId": "tethecat-bridged-usdt",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "ethereum",
    "identity": "0x0fe906e030a44ef24ca8c7dc7b7c53a6c4f00ce9",
    "coinId": "wrapped-aave-ethereum-lido-weth",
    "since": "2026-12-22"
@@ -24742,6 +24972,12 @@
   },
   {
    "platform": "ethereum",
+   "identity": "0x58f7345b5295e43aa454911571f13be186655be9",
+   "coinId": "garlicoin",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "ethereum",
    "identity": "0x590830dfdf9a3f68afcdde2694773debdf267774",
    "coinId": "giza",
    "since": "2026-12-22"
@@ -25081,6 +25317,12 @@
    "identity": "0x6a43795941113c2f58eb487001f4f8ee74b6938a",
    "coinId": "stabull-finance",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ethereum",
+   "identity": "0x6a547b25534234bb79ce6961a23db13de154b6f4",
+   "coinId": "tenbin-gold",
+   "since": "2027-01-01"
   },
   {
    "platform": "ethereum",
@@ -25477,6 +25719,12 @@
    "identity": "0x824e35f7a75324f99300afac75ecf7354e17ea26",
    "coinId": "tia",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ethereum",
+   "identity": "0x8287c7b963b405b7b8d467db9d79eec40625b13a",
+   "coinId": "swingby",
+   "since": "2027-01-01"
   },
   {
    "platform": "ethereum",
@@ -26023,6 +26271,12 @@
    "identity": "0xa0ed3359902eff692e5b8167038133a73d641909",
    "coinId": "defi-dollar",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "ethereum",
+   "identity": "0xa0f0546eb5e3ee7e8cfc5da12e5949f3ae622675",
+   "coinId": "toko",
+   "since": "2027-01-01"
   },
   {
    "platform": "ethereum",
@@ -27622,6 +27876,12 @@
   },
   {
    "platform": "galachain",
+   "identity": "E3yDkUnoqPQHz5GoEC619kiLKE",
+   "coinId": "galaconnect-bridged-jto-galachain",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "galachain",
    "identity": "ze7u8MDi3mWh9shiybAq5rLs14Q",
    "coinId": "galaconnect-bridged-usdc-galachain",
    "since": "2026-12-22"
@@ -28045,6 +28305,12 @@
    "identity": "0xbca703c64f616a17b4f2763f34f93400dbe20f17",
    "coinId": "eaton-corporation-plc-xstock",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "internet-computer",
+   "identity": "buwm7-7yaaa-aaaar-qagva-cai",
+   "coinId": "neuron-icp",
+   "since": "2027-01-01"
   },
   {
    "platform": "internet-computer",
@@ -28543,6 +28809,12 @@
    "identity": "0x62994bb3be13d3eaa2462477c25d5c7667d3ca55",
    "coinId": "abudium",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "memecore",
+   "identity": "0x9a360e5a5a4b17d789f07ea2c4131e886f29ab91",
+   "coinId": "bunana",
+   "since": "2027-01-01"
   },
   {
    "platform": "memecore",
@@ -30640,6 +30912,12 @@
   },
   {
    "platform": "sei-v2",
+   "identity": "0xb75d0b03c06a926e488e2659df1a861f860bd3d1",
+   "coinId": "ibc-bridged-usdt",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "sei-v2",
    "identity": "0xbd82f3bfe1df0c84faec88a22ebc34c9a86595dc",
    "coinId": "chips-2",
    "since": "2026-12-22"
@@ -31027,6 +31305,12 @@
    "identity": "2qHqHd1YXSa77DP7XqWvuUPVJbWMmZfbwr1QFtH1pump",
    "coinId": "quality-learing-center",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "2s8AT36jzHfYDnkT1rTTFZti7EkVHhXon6ptAi8cpump",
+   "coinId": "steve",
+   "since": "2027-01-01"
   },
   {
    "platform": "solana",
@@ -31591,6 +31875,12 @@
    "identity": "4Aar9R14YMbEie6yh8WcH1gWXrBtfucoFjw6SpjXpump",
    "coinId": "omegax-health-2",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "4CmYCPDzU22ck8hT6AiPVk2iTHg9SeYtPCXZNuonpump",
+   "coinId": "amuricah",
+   "since": "2027-01-01"
   },
   {
    "platform": "solana",
@@ -34582,6 +34872,12 @@
   },
   {
    "platform": "solana",
+   "identity": "Cc2ARNpZNWs6vo4weJ79xPdAUxDUxCtYfAuHjDuZpump",
+   "coinId": "drins",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "solana",
    "identity": "Cc3A1tC5uoM6vhj6oGiY5hywHMsairxij1siKL6fu45S",
    "coinId": "grokrooms",
    "since": "2026-12-22"
@@ -34615,6 +34911,12 @@
    "identity": "CeFrV65BuLHSsa4XGjaJau1af8Jr8e6Kxqc1iixwpump",
    "coinId": "klout-bet",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "CeoReCwAmt8iqjQoKQGEMqKERDWGxxDUED9zVYg3pump",
+   "coinId": "devious-mf",
+   "since": "2027-01-01"
   },
   {
    "platform": "solana",
@@ -34681,6 +34983,12 @@
    "identity": "CuAgWRcsKuNBoXLvytiRc1BQ4yF19gcxkX8ufmHNpump",
    "coinId": "dream26",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "CvjExRXeimM5PuviMAHHNQq7KUCBkWhAyoemgXVEpump",
+   "coinId": "satoshi-surge",
+   "since": "2027-01-01"
   },
   {
    "platform": "solana",
@@ -36094,6 +36402,12 @@
   },
   {
    "platform": "solana",
+   "identity": "GigiN7pb33qVqEebrAdghhYsHm477wdC347MPgyCpJ7F",
+   "coinId": "gigagirl",
+   "since": "2027-01-01"
+  },
+  {
+   "platform": "solana",
    "identity": "GjCqkMr8uvYibgummgXXcrD7jtxUQ17Ljtr8uo4zRULC",
    "coinId": "smol-bun",
    "since": "2026-12-22"
@@ -36895,6 +37209,12 @@
    "identity": "WchjLJqbq8AY283hoYKLs7ikBVYbnxUD8aHZf5upump",
    "coinId": "the-krill",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "solana",
+   "identity": "XANDuUoVoUqniKkpcKhrxmvYJybpJvUxJLr21Gaj3Hx",
+   "coinId": "xandeum",
+   "since": "2027-01-01"
   },
   {
    "platform": "solana",
@@ -37741,6 +38061,12 @@
    "identity": "0xa784ee99f7ed95f19a1a8dba8f3953cd2f92be2d721f379fa1dc4e1f488f2364::suirwapin::SUIRWAPIN",
    "coinId": "rwadepin-protocol",
    "since": "2026-12-22"
+  },
+  {
+   "platform": "sui",
+   "identity": "0xaafc4f740de0dd0dde642a31148fb94517087052f19afb0f7bed1dc41a50c77b::scallop_sui::SCALLOP_SUI",
+   "coinId": "ssui",
+   "since": "2027-01-01"
   },
   {
    "platform": "sui",
